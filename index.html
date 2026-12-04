@@ -232,6 +232,45 @@
       animation: hudPop 180ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
     }
 
+    /* Upgraded 2026 Compatibility Hub Glow & Interactive App Tiles */
+    .compat-hub-border {
+      position: relative;
+      background: linear-gradient(155deg, rgba(11, 18, 34, 0.96) 0%, rgba(6, 10, 20, 0.98) 100%);
+      border: 1px solid rgba(46, 232, 214, 0.25);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(46, 232, 214, 0.14);
+    }
+    .compat-hub-border::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 8%;
+      right: 8%;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #2EE8D6, #2481F2, transparent);
+      border-radius: 9999px;
+      opacity: 0.9;
+    }
+    .app-tile {
+      background: linear-gradient(160deg, rgba(12, 20, 38, 0.95), rgba(7, 12, 24, 0.98));
+      border: 1px solid #1D2D4A;
+      transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1), border-color 180ms ease, box-shadow 180ms ease;
+    }
+    .app-tile:hover {
+      transform: translateY(-2px);
+      border-color: rgba(46, 232, 214, 0.55);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.55), 0 0 18px rgba(46, 232, 214, 0.14);
+    }
+    .hw-card {
+      background: linear-gradient(160deg, rgba(11, 19, 36, 0.94), rgba(6, 10, 20, 0.98));
+      border: 1px solid #1D2D4A;
+      transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1), border-color 200ms ease, box-shadow 200ms ease;
+    }
+    .hw-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(56, 189, 248, 0.5);
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.65), 0 0 24px rgba(36, 129, 242, 0.16);
+    }
+
     input[type=number]::-webkit-inner-spin-button,
     input[type=number]::-webkit-outer-spin-button {
       -webkit-appearance: none;
@@ -380,224 +419,166 @@
   </div>
 
   <!-- =========================================================================
-       2. HERO SECTION + AUDIBLE 16:9 LIVING-ROOM FILTER DEMO
+       2. HERO SECTION & AUDIBLE LIVING-ROOM LIVE DEMO TV (#top / #demo)
        ========================================================================= -->
-  <section id="top" class="relative hero-glow bg-obsidian-grid pt-8 pb-14 sm:pt-14 sm:pb-20 overflow-hidden">
+  <section id="top" class="relative hero-glow bg-obsidian-grid pt-8 sm:pt-12 pb-14 sm:pb-20 overflow-hidden">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
 
-        <!-- Left Hero Copy -->
+        <!-- Left 5 Cols: Hero Copy & Primary CTAs -->
         <div class="lg:col-span-5 text-center lg:text-left">
-          <div class="inline-flex items-center gap-2.5 px-3 py-1.5 rounded-full bg-[#0B1222]/90 border border-[#2EE8D6]/35 mb-5 shadow-[0_0_24px_rgba(46,232,214,0.14)]">
-            <img alt="PureStream Emblem" class="ps-logo-img w-6 h-6" />
-            <span class="text-xs font-bold tracking-wide text-teal-200">Pay What You Want • Starts at $0</span>
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#0B1222]/90 border border-[#2EE8D6]/35 text-xs font-bold text-teal-200 mb-5 shadow-[0_0_24px_rgba(46,232,214,0.12)]">
+            <img alt="PureStream" class="ps-logo-img w-5 h-5" />
+            <span>Pay What You Want ($0+) • Full Surround Preserved</span>
           </div>
 
-          <h1 class="text-3xl sm:text-5xl font-black tracking-tight text-white leading-[1.08]">
+          <h1 class="text-3xl sm:text-5xl font-black tracking-tight leading-[1.08] text-white">
             Stream the Movies You Love.
-            <span class="block mt-1.5 text-pure-gradient">
-              Skip the Stuff You Don't.
-            </span>
+            <span class="block text-pure-gradient mt-1">Skip the Stuff You Don't.</span>
           </h1>
 
-          <p class="mt-4 sm:mt-5 text-sm sm:text-base text-slate-300 leading-relaxed max-w-xl mx-auto lg:mx-0">
-            PureStream automatically mutes harsh language and skips unwanted scenes right on your TV—using the streaming apps you already subscribe to, while keeping <strong class="text-white">Full Surround Sound &amp; Spatial Audio (5.1, 7.1+, Dolby Atmos, DTS:X)</strong> completely intact.
+          <p class="mt-4 text-sm sm:text-base text-slate-300 leading-relaxed max-w-xl mx-auto lg:mx-0">
+            PureStream quietly mutes harsh language and skips unwanted scenes in real time across Netflix, HBO Max, Prime Video, Disney+, and more—while keeping <strong class="text-white">full surround sound &amp; spatial audio</strong> completely untouched.
           </p>
 
-          <!-- Primary Hero Action Buttons -->
-          <div class="mt-6 flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center justify-center lg:justify-start gap-2.5">
-            <a href="#download" class="tap-target btn-pure inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl text-sm font-extrabold text-[#050810]">
+          <div class="mt-6 flex flex-col sm:flex-row items-stretch sm:items-center justify-center lg:justify-start gap-3">
+            <a href="#download" class="tap-target btn-pure inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl text-sm sm:text-base font-extrabold text-[#050810]">
               <span>Download Free ($0+)</span>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 19h16" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
             </a>
-            <a href="#demo" class="tap-target inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl bg-[#0B1222]/95 border border-[#1D2D4A] hover:border-[#2EE8D6]/60 text-sm font-bold text-slate-100 transition">
-              <span>🔊 Hear Live Demo</span>
-            </a>
-            <a href="#invite" class="tap-target inline-flex items-center justify-center gap-2 px-4 py-3 rounded-2xl bg-teal-500/10 border border-teal-400/35 hover:border-[#2EE8D6] text-xs sm:text-sm font-bold text-[#2EE8D6] transition">
-              <span>🎟️ Founding Invite Program</span>
-            </a>
+            <button onclick="startDemoWithSound(); document.getElementById('demo').scrollIntoView({behavior:'smooth', block:'center'});"
+              class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-[#0B1222] border border-[#1D2D4A] hover:border-[#2EE8D6] text-sm font-bold text-teal-200 transition cursor-pointer">
+              <span>🔊 Try Live Demo</span>
+            </button>
           </div>
 
-          <!-- Platform Availability & Store Roadmap Strip -->
-          <div class="mt-7 pt-6 border-t border-[#1D2D4A]/80">
-            <div class="text-[11px] font-bold uppercase tracking-widest text-[#94A3B8] mb-3">Platform Availability</div>
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-left">
-              <!-- Live Now -->
-              <a href="#download" class="tap-target rounded-xl bg-[#0B1222]/95 border border-emerald-400/45 hover:border-emerald-300 p-3 transition flex flex-col justify-center">
-                <div class="flex items-center justify-between gap-1 mb-1">
-                  <span class="text-xs font-extrabold text-white">Android TV</span>
-                  <span class="px-1.5 py-0.5 rounded text-[9px] font-extrabold uppercase bg-emerald-500/20 text-emerald-300 border border-emerald-400/35">Live Now</span>
-                </div>
-                <div class="text-[10.5px] text-[#94A3B8] leading-snug">Direct Download • Shield, Google TV &amp; Onn 4K</div>
-              </a>
-
-              <!-- Google Play Coming Soon -->
-              <button onclick="openNotifyModal('Google Play Store')"
-                class="rounded-xl bg-[#0B1222]/95 border border-teal-400/30 hover:border-[#2EE8D6] p-3 text-left transition cursor-pointer flex flex-col justify-center">
-                <div class="flex items-center justify-between gap-1 mb-1">
-                  <span class="inline-flex items-center gap-1 text-xs font-extrabold text-white">
-                    <svg class="w-3.5 h-3.5 text-[#2EE8D6] shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M3.6 2.4c-.4.4-.6 1-.6 1.8v15.6c0 .8.2 1.4.6 1.8l.1.1 8.8-8.8v-.2L3.7 2.3l-.1.1zM15.4 15l-2.9-2.9v-.2l2.9-2.9.1.1 3.4 2c1 .5 1 1.4 0 2l-3.4 1.9h-.1zM15.5 14.9L12.5 12 3.6 20.9c.3.4.9.4 1.6 0l10.3-6zM15.5 9.1L5.2 3.1c-.7-.4-1.3-.4-1.6 0L12.5 12l3-2.9z"/></svg>
-                    Google Play
-                  </span>
-                  <span class="px-1.5 py-0.5 rounded text-[9px] font-extrabold uppercase bg-teal-500/15 text-[#2EE8D6] border border-teal-400/35">Soon</span>
-                </div>
-                <div class="text-[10.5px] text-[#94A3B8] leading-snug">Coming Soon • Get notified</div>
-              </button>
-
-              <!-- Apple App Store Coming Later -->
-              <button onclick="openNotifyModal('Apple App Store / Apple TV')"
-                class="rounded-xl bg-[#0B1222]/95 border border-blue-400/30 hover:border-[#2481F2] p-3 text-left transition cursor-pointer flex flex-col justify-center">
-                <div class="flex items-center justify-between gap-1 mb-1">
-                  <span class="inline-flex items-center gap-1 text-xs font-extrabold text-white">
-                    <svg class="w-3.5 h-3.5 text-sky-300 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
-                    App Store
-                  </span>
-                  <span class="px-1.5 py-0.5 rounded text-[9px] font-extrabold uppercase bg-blue-500/15 text-sky-300 border border-blue-400/35">Later</span>
-                </div>
-                <div class="text-[10.5px] text-[#94A3B8] leading-snug">Apple TV • Join waitlist</div>
-              </button>
-            </div>
+          <div class="mt-5 flex flex-wrap items-center justify-center lg:justify-start gap-x-4 gap-y-1.5 text-xs text-[#94A3B8]">
+            <span class="inline-flex items-center gap-1.5"><span class="text-emerald-400 font-bold">✓</span> No Account Needed</span>
+            <span class="inline-flex items-center gap-1.5"><span class="text-emerald-400 font-bold">✓</span> Zero Data Selling</span>
+            <span class="inline-flex items-center gap-1.5"><span class="text-emerald-400 font-bold">✓</span> Family Movie Act Compliant</span>
           </div>
         </div>
 
-        <!-- Right Column: Audible 16:9 Living-Room Filter Demo -->
+        <!-- Right 7 Cols: Interactive Audible 16:9 Living-Room Demo TV -->
         <div id="demo" class="lg:col-span-7 scroll-mt-20">
-          <div class="glass-card rounded-3xl p-3 sm:p-5 border-[#2EE8D6]/25">
-            <!-- 16:9 Living-Room TV Frame -->
-            <div class="tv-screen-bg tv-demo-screen relative rounded-2xl overflow-hidden border border-[#1D2D4A] flex flex-col justify-between p-2.5 sm:p-5 shadow-[0_24px_65px_rgba(0,0,0,0.75)]">
+          <div class="glass-card rounded-3xl p-3 sm:p-4 border-[#2EE8D6]/30 shadow-[0_24px_70px_rgba(0,0,0,0.75)]">
+            <!-- 16:9 Simulated TV Screen -->
+            <div class="tv-demo-screen tv-screen-bg relative rounded-2xl overflow-hidden border border-[#1D2D4A] flex flex-col justify-between p-3 sm:p-4">
+              <!-- Top Overlay Row: Watermark + Dynamic PureStream HUD -->
+              <div class="flex items-start justify-between gap-2 relative z-10">
+                <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/55 border border-white/10 backdrop-blur-md">
+                  <img alt="PureStream" class="ps-logo-img w-4 h-4" />
+                  <span id="simSceneTag" class="sim-tag-clamp font-bold tracking-wider uppercase text-slate-200">SCENE 01 • NIGHT PURSUIT</span>
+                </div>
+                <div id="simHudMount" class="max-w-[58%] sm:max-w-[52%]"></div>
+              </div>
 
-              <!-- Initial Centered Tap-to-Play Audio Unlock Overlay -->
+              <!-- Center Subtitle / Dialogue Caption Area -->
+              <div class="relative z-10 flex flex-col items-center justify-center text-center px-2 my-auto">
+                <div id="simSubtitleBox"
+                  class="sim-sub-clamp inline-block max-w-[94%] px-3.5 py-2 rounded-xl bg-black/65 border border-white/10 text-slate-100 font-semibold leading-snug backdrop-blur-sm shadow-lg">
+                  <em>[ Tap Play to hear live real-time muting &amp; scene skipping ]</em>
+                </div>
+              </div>
+
+              <!-- Bottom Screen Strip: Waveform + Audio Status -->
+              <div class="relative z-10 flex items-center justify-between gap-2 rounded-xl bg-black/60 border border-white/10 px-2.5 sm:px-3.5 py-1.5 sm:py-2 backdrop-blur-md">
+                <div class="flex items-center gap-2 min-w-0">
+                  <span id="simAudioBadge" class="sim-tag-clamp font-extrabold text-[#2EE8D6] uppercase tracking-wider truncate">● Full Surround Ready</span>
+                </div>
+                <div id="simWaveform" class="flex items-center gap-0.5 sm:gap-1 h-5 sm:h-8 shrink-0"></div>
+                <span id="simDbMeter" class="sim-tag-clamp font-mono text-sky-300 font-bold ml-1 shrink-0">READY</span>
+              </div>
+
+              <!-- Tap-to-Start Unlocker Overlay (Guarantees Mobile iOS/Android Audio Unlock) -->
               <div id="simStartOverlay" onclick="startDemoWithSound()"
-                class="absolute inset-0 z-30 bg-[#050810]/72 backdrop-blur-[3px] flex flex-col items-center justify-center p-4 text-center cursor-pointer transition-opacity duration-200">
-                <button type="button"
-                  class="btn-pure inline-flex items-center justify-center gap-2.5 px-5 sm:px-7 py-3 sm:py-3.5 rounded-2xl text-xs sm:text-base font-extrabold text-[#050810] shadow-[0_0_40px_rgba(46,232,214,0.45)] cursor-pointer">
-                  <span>▶</span>
-                  <span>Tap to Play Live Demo (With Sound)</span>
-                </button>
-                <p class="mt-2.5 text-[10.5px] sm:text-xs font-medium text-slate-300 max-w-xs">
-                  Hear the movie soundtrack mute cleanly on profanity — then toggle filters OFF to hear the before-and-after.
+                class="absolute inset-0 z-20 bg-[#050810]/78 backdrop-blur-sm flex flex-col items-center justify-center p-4 text-center cursor-pointer transition-opacity duration-200">
+                <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full btn-pure flex items-center justify-center text-[#050810] shadow-[0_0_40px_rgba(46,232,214,0.5)] mb-3">
+                  <svg class="w-7 h-7 ml-1" viewBox="0 0 24 24" fill="currentColor">
+                    <polygon points="6 4 20 12 6 20 6 4" />
+                  </svg>
+                </div>
+                <div class="text-sm sm:text-base font-extrabold text-white">▶ Tap to Play Live Demo (With Sound)</div>
+                <p class="text-[11px] sm:text-xs text-slate-300 mt-1 max-w-xs">
+                  Hear the movie soundtrack drop cleanly to silence at 00:07 and jump past scenes at 00:13 &amp; 00:19.
                 </p>
-              </div>
-
-              <!-- Top Row: TV Watermark + Live PureStream HUD Badge -->
-              <div class="flex items-start justify-between gap-2 relative z-20">
-                <div class="inline-flex items-center gap-1.5 sm:gap-2 px-2 sm:px-2.5 py-1 rounded-full bg-black/65 border border-white/15 backdrop-blur-md shrink-0">
-                  <img alt="PureStream" class="ps-logo-img w-4 h-4 sm:w-5 sm:h-5" />
-                  <span class="sim-tag-clamp font-semibold text-slate-200 whitespace-nowrap">Action Night • <strong class="text-white">4K HDR</strong></span>
-                </div>
-
-                <div id="simHudMount" class="flex justify-end min-w-0 max-w-[60%]">
-                  <div class="hud-pop rounded-xl sm:rounded-2xl bg-[#0B1222]/92 border border-[#2EE8D6]/75 px-2.5 sm:px-3.5 py-1 sm:py-2 shadow-[0_12px_32px_rgba(0,0,0,0.8)] backdrop-blur-md flex items-center gap-1.5 sm:gap-2 min-w-0">
-                    <span class="w-2 h-2 rounded-full bg-[#2EE8D6] shadow-[0_0_8px_#2EE8D6] shrink-0"></span>
-                    <div class="min-w-0">
-                      <div class="sim-title-clamp font-extrabold text-white leading-tight truncate">🛡️ PureStream Active</div>
-                      <div class="sim-tag-clamp font-semibold text-teal-200 leading-tight truncate">Full Surround Preserved</div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Center: Scene Label + Audible Waveform Meter + Subtitle Line -->
-              <div class="my-auto py-1 flex flex-col items-center justify-center text-center relative z-10">
-                <div id="simSceneTag" class="sim-tag-clamp px-2.5 py-0.5 rounded-full bg-white/5 border border-white/10 font-bold tracking-widest uppercase text-[#2EE8D6] mb-1 sm:mb-2">
-                  AUDIBLE LIVING-ROOM DEMO
-                </div>
-
-                <div class="w-full max-w-[235px] sm:max-w-sm rounded-xl sm:rounded-2xl bg-[#050810]/82 border border-[#1D2D4A] px-2.5 sm:px-4 py-1.5 sm:py-2.5 backdrop-blur-md">
-                  <div class="flex items-center justify-between sim-tag-clamp font-bold mb-1">
-                    <span id="simAudioBadge" class="text-[#2EE8D6] uppercase tracking-wider truncate">● Full Surround Audio</span>
-                    <span id="simDbMeter" class="font-mono text-sky-300 ml-2 shrink-0">READY</span>
-                  </div>
-                  <div id="simWaveform" class="h-5 sm:h-9 flex items-center justify-between gap-0.5 sm:gap-1 px-0.5"></div>
-                </div>
-
-                <div id="simSubtitleBox" class="sim-sub-clamp mt-1.5 sm:mt-2.5 px-2.5 sm:px-3.5 py-1 sm:py-1.5 rounded-xl bg-black/78 border border-white/10 font-semibold text-slate-100 max-w-[96%] sm:max-w-lg leading-snug">
-                  "Hold the line — they're right behind us!"
-                </div>
-              </div>
-
-              <!-- Bottom Interactive 24-Second Timeline Scrubber -->
-              <div class="relative z-20 bg-black/68 border border-white/10 rounded-xl px-2.5 sm:px-3.5 py-1.5 sm:py-2 backdrop-blur-md">
-                <div class="flex items-center justify-between sim-tag-clamp font-mono text-slate-300 mb-1">
-                  <span id="simTimeCurrent" class="font-bold text-white">00:00</span>
-                  <div class="flex items-center gap-2 sm:gap-3 font-sans font-semibold">
-                    <span class="inline-flex items-center gap-1 text-teal-200"><span class="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-[#2EE8D6]"></span>Mute</span>
-                    <span class="inline-flex items-center gap-1 text-amber-200"><span class="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-amber-400"></span>Nudity</span>
-                    <span class="inline-flex items-center gap-1 text-rose-200"><span class="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-rose-400"></span>Violence</span>
-                  </div>
-                  <span class="font-bold text-slate-400">00:24</span>
-                </div>
-
-                <!-- 24s Timeline: Mute 7–10s (29.17%–41.67%), Nudity 13–17s (54.17%–70.83%), Gore 19–22s (79.17%–91.67%) -->
-                <div id="simTimelineTrack" onclick="scrubSimTimeline(event)"
-                  class="relative h-3 sm:h-2.5 rounded-full bg-slate-800/95 overflow-hidden cursor-pointer border border-slate-700/80 touch-none">
-                  <div id="zoneBar-language" class="absolute top-0 bottom-0 bg-[#2EE8D6]/85 transition-opacity" style="left: 29.17%; width: 12.5%;"></div>
-                  <div id="zoneBar-nudity" class="absolute top-0 bottom-0 bg-amber-400/85 transition-opacity" style="left: 54.17%; width: 16.67%;"></div>
-                  <div id="zoneBar-violence" class="absolute top-0 bottom-0 bg-rose-400/85 transition-opacity" style="left: 79.17%; width: 12.5%;"></div>
-
-                  <div id="simProgressFill" class="absolute top-0 bottom-0 left-0 bg-white/25 pointer-events-none" style="width: 0%;"></div>
-                  <div id="simPlayhead" class="absolute top-0 bottom-0 w-1 bg-white shadow-[0_0_10px_#FFFFFF] pointer-events-none" style="left: 0%;"></div>
-                </div>
               </div>
             </div>
 
-            <!-- Controls Live OUTSIDE the 16:9 TV Frame (Zero Mobile Overlap) -->
-            <div class="mt-4 space-y-3">
-              <!-- Transport Row -->
-              <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
-                <button id="simPlayBtn" onclick="toggleSimPlay()"
-                  class="btn-pure inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold text-[#050810] cursor-pointer">
-                  <span id="simPlayIcon">▶</span>
-                  <span id="simPlayLabel">Play Demo</span>
-                </button>
-
-                <button id="simSoundBtn" onclick="toggleSimSound()"
-                  class="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-[#080D1A] border border-[#2EE8D6]/55 hover:border-[#2EE8D6] text-xs sm:text-sm font-bold text-[#2EE8D6] transition cursor-pointer">
-                  <span id="simSoundIcon">🔊</span>
-                  <span id="simSoundLabel">Sound ON</span>
-                </button>
-
-                <button onclick="jumpToMuteTest()"
-                  class="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-[#080D1A] border border-[#1D2D4A] hover:border-[#2EE8D6] text-xs font-bold text-slate-200 transition cursor-pointer">
-                  <span>🔇</span>
-                  <span>Mute Test</span>
-                </button>
-
-                <button onclick="jumpToSkipTest()"
-                  class="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-[#080D1A] border border-[#1D2D4A] hover:border-amber-400 text-xs font-bold text-slate-200 transition cursor-pointer">
-                  <span>⏭️</span>
-                  <span>Skip Test</span>
-                </button>
+            <!-- Interactive Timeline Scrubber (Outside 16:9 Screen so Nothing Overlaps on Mobile) -->
+            <div class="mt-3 px-1">
+              <div class="flex items-center justify-between text-[11px] font-mono text-[#94A3B8] mb-1.5">
+                <span id="simTimeCurrent">00:00</span>
+                <span class="text-[10.5px] font-sans text-slate-400">Tap timeline to scrub • Colored markers = filtered moments</span>
+                <span>00:25</span>
               </div>
-
-              <!-- 3 Interactive Filter Toggle Switches -->
-              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
-                <button id="sw-language" onclick="toggleSimFilter('language')"
-                  class="toggle-on-teal flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-xl bg-[#080D1A] border border-[#1D2D4A] hover:border-[#2EE8D6]/60 text-left transition cursor-pointer">
-                  <div class="min-w-0">
-                    <div class="text-xs font-bold text-white">Language Mute</div>
-                    <div id="sw-language-sub" class="text-[10.5px] text-[#2EE8D6] truncate">00:07–00:10 • Silent Cut</div>
-                  </div>
-                  <div class="toggle-track"><div class="toggle-thumb"></div></div>
-                </button>
-
-                <button id="sw-nudity" onclick="toggleSimFilter('nudity')"
-                  class="toggle-on-amber flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-xl bg-[#080D1A] border border-[#1D2D4A] hover:border-amber-400/60 text-left transition cursor-pointer">
-                  <div class="min-w-0">
-                    <div class="text-xs font-bold text-white">Nudity &amp; Sex Skip</div>
-                    <div id="sw-nudity-sub" class="text-[10.5px] text-amber-300 truncate">00:13–00:17 • Auto-Skip</div>
-                  </div>
-                  <div class="toggle-track"><div class="toggle-thumb"></div></div>
-                </button>
-
-                <button id="sw-violence" onclick="toggleSimFilter('violence')"
-                  class="toggle-on-rose flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-xl bg-[#080D1A] border border-[#1D2D4A] hover:border-rose-400/60 text-left transition cursor-pointer">
-                  <div class="min-w-0">
-                    <div class="text-xs font-bold text-white">Graphic Violence Skip</div>
-                    <div id="sw-violence-sub" class="text-[10.5px] text-rose-300 truncate">00:19–00:22 • Auto-Skip</div>
-                  </div>
-                  <div class="toggle-track"><div class="toggle-thumb"></div></div>
-                </button>
+              <div id="simTimelineTrack" onclick="scrubSimTimeline(event)" ontouchstart="scrubSimTimeline(event)"
+                class="relative h-3 rounded-full bg-[#060B16] border border-[#1D2D4A] cursor-pointer overflow-visible">
+                <!-- Zone Marker Bars: 7-10s (28%-40%), 13-17s (52%-68%), 19-22s (76%-88%) -->
+                <div id="zoneBar-language" class="absolute top-0 bottom-0 left-[28%] w-[12%] bg-rose-500/55 rounded-full transition-opacity"></div>
+                <div id="zoneBar-nudity" class="absolute top-0 bottom-0 left-[52%] w-[16%] bg-amber-400/55 rounded-full transition-opacity"></div>
+                <div id="zoneBar-violence" class="absolute top-0 bottom-0 left-[76%] w-[12%] bg-rose-400/55 rounded-full transition-opacity"></div>
+                <!-- Progress Fill -->
+                <div id="simProgressFill" class="absolute top-0 bottom-0 left-0 w-0 rounded-full bg-gradient-to-r from-[#2EE8D6] to-[#2481F2] pointer-events-none"></div>
+                <!-- Playhead Knob -->
+                <div id="simPlayhead" class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 left-0 w-4 h-4 rounded-full bg-white border-2 border-[#2EE8D6] shadow-[0_0_10px_#2EE8D6] pointer-events-none"></div>
               </div>
+            </div>
+
+            <!-- Transport Controls Row -->
+            <div class="mt-3 grid grid-cols-2 sm:grid-cols-4 gap-2">
+              <button onclick="toggleSimPlay()"
+                class="btn-pure inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold text-[#050810] cursor-pointer">
+                <span id="simPlayIcon">▶</span>
+                <span id="simPlayLabel">Play Demo</span>
+              </button>
+              <button id="simSoundBtn" onclick="toggleSimSound()"
+                class="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-[#080D1A] border border-[#2EE8D6]/55 hover:border-[#2EE8D6] text-xs sm:text-sm font-bold text-[#2EE8D6] transition cursor-pointer">
+                <span id="simSoundIcon">🔊</span>
+                <span id="simSoundLabel">Sound ON</span>
+              </button>
+              <button onclick="jumpToMuteTest()"
+                class="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-[#080D1A] border border-[#1D2D4A] hover:border-rose-400/60 text-xs font-bold text-slate-200 transition cursor-pointer">
+                <span>🔇</span>
+                <span>Jump to Mute</span>
+              </button>
+              <button onclick="jumpToSkipTest()"
+                class="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-[#080D1A] border border-[#1D2D4A] hover:border-amber-400/60 text-xs font-bold text-slate-200 transition cursor-pointer">
+                <span>⏭️</span>
+                <span>Jump to Skip</span>
+              </button>
+            </div>
+
+            <!-- 3 Live Interactive Filter Toggles -->
+            <div class="mt-3 grid grid-cols-1 sm:grid-cols-3 gap-2">
+              <button id="sw-language" onclick="toggleSimFilter('language')"
+                class="toggle-on-teal rounded-xl bg-[#070C18] border border-[#1D2D4A] hover:border-[#2EE8D6]/60 px-3 py-2.5 flex items-center justify-between gap-2 text-left transition cursor-pointer">
+                <div class="min-w-0">
+                  <div class="text-xs font-extrabold text-white truncate">Language Mute</div>
+                  <div id="sw-language-sub" class="text-[10.5px] text-[#94A3B8] truncate">00:07–00:10 • Silent Cut</div>
+                </div>
+                <div class="toggle-track"><div class="toggle-thumb"></div></div>
+              </button>
+
+              <button id="sw-nudity" onclick="toggleSimFilter('nudity')"
+                class="toggle-on-amber rounded-xl bg-[#070C18] border border-[#1D2D4A] hover:border-amber-400/60 px-3 py-2.5 flex items-center justify-between gap-2 text-left transition cursor-pointer">
+                <div class="min-w-0">
+                  <div class="text-xs font-extrabold text-white truncate">Nudity &amp; Sex Skip</div>
+                  <div id="sw-nudity-sub" class="text-[10.5px] text-[#94A3B8] truncate">00:13–00:17 • Auto-Skip</div>
+                </div>
+                <div class="toggle-track"><div class="toggle-thumb"></div></div>
+              </button>
+
+              <button id="sw-violence" onclick="toggleSimFilter('violence')"
+                class="toggle-on-rose rounded-xl bg-[#070C18] border border-[#1D2D4A] hover:border-rose-400/60 px-3 py-2.5 flex items-center justify-between gap-2 text-left transition cursor-pointer">
+                <div class="min-w-0">
+                  <div class="text-xs font-extrabold text-white truncate">Graphic Violence Skip</div>
+                  <div id="sw-violence-sub" class="text-[10.5px] text-[#94A3B8] truncate">00:19–00:22 • Auto-Skip</div>
+                </div>
+                <div class="toggle-track"><div class="toggle-thumb"></div></div>
+              </button>
             </div>
           </div>
         </div>
@@ -606,27 +587,211 @@
   </section>
 
   <!-- =========================================================================
-       3. SUPPORTED STREAMING APPS STRIP
+       3. STREAMLINED 2026 STREAMING APPS, DEVICES & SURROUND AUDIO HUB
        ========================================================================= -->
-  <section class="py-8 sm:py-10 border-t border-[#1D2D4A]/70 bg-[#070B16]/80">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-      <p class="text-[11px] font-bold uppercase tracking-[0.18em] text-[#94A3B8] mb-4">
-        Works Alongside the Streaming Apps Your Family Already Uses
-      </p>
-      <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-2.5 max-w-5xl mx-auto">
-        <span class="px-3.5 py-1.5 rounded-full bg-[#0B1222] border border-[#1D2D4A] text-xs sm:text-sm font-bold text-slate-100">Netflix</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-[#0B1222] border border-[#1D2D4A] text-xs sm:text-sm font-bold text-slate-100">Max</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-[#0B1222] border border-[#1D2D4A] text-xs sm:text-sm font-bold text-slate-100">Prime Video</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-[#0B1222] border border-[#1D2D4A] text-xs sm:text-sm font-bold text-slate-100">Disney+</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-[#0B1222] border border-[#1D2D4A] text-xs sm:text-sm font-bold text-slate-100">Hulu</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-[#0B1222] border border-[#1D2D4A] text-xs sm:text-sm font-bold text-slate-100">Peacock</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-[#0B1222] border border-[#1D2D4A] text-xs sm:text-sm font-bold text-slate-100">Paramount+</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-[#0B1222] border border-[#1D2D4A] text-xs sm:text-sm font-bold text-slate-100">Apple TV+</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-[#0B1222] border border-[#1D2D4A] text-xs sm:text-sm font-bold text-slate-100">Crunchyroll</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-[#0B1222] border border-[#1D2D4A] text-xs sm:text-sm font-bold text-slate-100">Tubi</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-[#0B1222] border border-[#1D2D4A] text-xs sm:text-sm font-bold text-slate-100">Pluto TV</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-[#0B1222] border border-[#1D2D4A] text-xs sm:text-sm font-bold text-slate-100">Kodi</span>
-        <span class="px-3.5 py-1.5 rounded-full bg-[#0B1222] border border-[#1D2D4A] text-xs sm:text-sm font-bold text-slate-100">Stremio</span>
+  <section id="compatibility" class="py-14 sm:py-20 border-t border-[#1D2D4A]/70 bg-[#060A14] relative overflow-hidden scroll-mt-16">
+    <!-- Subtle Ambient Orbital Glow -->
+    <div class="absolute inset-0 pointer-events-none bg-[radial-gradient(640px_circle_at_15%_20%,rgba(46,232,214,0.08),transparent_60%),radial-gradient(640px_circle_at_85%_80%,rgba(36,129,242,0.11),transparent_60%)]"></div>
+
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-teal-500/10 border border-teal-400/35 text-[#2EE8D6] text-xs font-bold tracking-widest uppercase mb-3">
+          <span class="w-1.5 h-1.5 rounded-full bg-[#2EE8D6] shadow-[0_0_8px_#2EE8D6]"></span>
+          Apps, Devices &amp; Audio
+        </span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-white">
+          Works With What You Already Own
+        </h2>
+        <p class="mt-2.5 text-[#94A3B8] text-sm sm:text-base">
+          Runs quietly alongside your favorite streaming apps, living-room hardware, and theater sound systems.
+        </p>
+      </div>
+
+      <!-- PART A: Clean Filterable Streaming Apps Card -->
+      <div class="compat-hub-border rounded-3xl p-5 sm:p-6 mb-5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+          <div class="flex items-center gap-2.5">
+            <h3 class="text-base font-extrabold text-white">🎬 Supported Streaming Apps</h3>
+            <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase bg-teal-500/15 text-[#2EE8D6] border border-teal-400/35">15+ Apps</span>
+          </div>
+
+          <div class="flex flex-wrap gap-1.5" role="tablist" aria-label="Filter streaming apps">
+            <button onclick="filterCompatApps('all')" data-compat-tab="all"
+              class="compat-tab-btn px-3 py-1.5 rounded-xl bg-teal-500/20 border border-[#2EE8D6] text-xs font-bold text-white transition cursor-pointer">
+              All
+            </button>
+            <button onclick="filterCompatApps('major')" data-compat-tab="major"
+              class="compat-tab-btn px-3 py-1.5 rounded-xl bg-[#070C18] border border-[#1D2D4A] hover:border-[#2EE8D6]/50 text-xs font-bold text-slate-300 transition cursor-pointer">
+              Major
+            </button>
+            <button onclick="filterCompatApps('anime')" data-compat-tab="anime"
+              class="compat-tab-btn px-3 py-1.5 rounded-xl bg-[#070C18] border border-[#1D2D4A] hover:border-[#2EE8D6]/50 text-xs font-bold text-slate-300 transition cursor-pointer">
+              Anime &amp; Free
+            </button>
+            <button onclick="filterCompatApps('players')" data-compat-tab="players"
+              class="compat-tab-btn px-3 py-1.5 rounded-xl bg-[#070C18] border border-[#1D2D4A] hover:border-[#2EE8D6]/50 text-xs font-bold text-slate-300 transition cursor-pointer">
+              Players
+            </button>
+          </div>
+        </div>
+
+        <div id="compatAppGrid" class="flex flex-wrap gap-2">
+          <div data-app-cat="major" class="app-tile rounded-full px-3.5 py-2 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-[#E50914] shadow-[0_0_8px_#E50914] shrink-0"></span>
+            <span class="text-xs font-bold text-slate-100">Netflix</span>
+          </div>
+          <div data-app-cat="major" class="app-tile rounded-full px-3.5 py-2 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-[#60A5FA] shadow-[0_0_8px_#60A5FA] shrink-0"></span>
+            <span class="text-xs font-bold text-slate-100">HBO Max</span>
+          </div>
+          <div data-app-cat="major" class="app-tile rounded-full px-3.5 py-2 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-[#00A8E1] shadow-[0_0_8px_#00A8E1] shrink-0"></span>
+            <span class="text-xs font-bold text-slate-100">Prime Video</span>
+          </div>
+          <div data-app-cat="major" class="app-tile rounded-full px-3.5 py-2 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-[#38BDF8] shadow-[0_0_8px_#38BDF8] shrink-0"></span>
+            <span class="text-xs font-bold text-slate-100">Disney+</span>
+          </div>
+          <div data-app-cat="major" class="app-tile rounded-full px-3.5 py-2 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-[#1CE783] shadow-[0_0_8px_#1CE783] shrink-0"></span>
+            <span class="text-xs font-bold text-slate-100">Hulu</span>
+          </div>
+          <div data-app-cat="major" class="app-tile rounded-full px-3.5 py-2 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-[#2563EB] shadow-[0_0_8px_#2563EB] shrink-0"></span>
+            <span class="text-xs font-bold text-slate-100">Paramount+</span>
+          </div>
+          <div data-app-cat="major" class="app-tile rounded-full px-3.5 py-2 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-[#FACC15] shadow-[0_0_8px_#FACC15] shrink-0"></span>
+            <span class="text-xs font-bold text-slate-100">Peacock</span>
+          </div>
+          <div data-app-cat="major" class="app-tile rounded-full px-3.5 py-2 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-[#E2E8F0] shadow-[0_0_8px_#E2E8F0] shrink-0"></span>
+            <span class="text-xs font-bold text-slate-100">Apple TV+</span>
+          </div>
+          <div data-app-cat="major" class="app-tile rounded-full px-3.5 py-2 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-[#EF4444] shadow-[0_0_8px_#EF4444] shrink-0"></span>
+            <span class="text-xs font-bold text-slate-100">YouTube Movies</span>
+          </div>
+          <div data-app-cat="anime" class="app-tile rounded-full px-3.5 py-2 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-[#F97316] shadow-[0_0_8px_#F97316] shrink-0"></span>
+            <span class="text-xs font-bold text-slate-100">Crunchyroll</span>
+          </div>
+          <div data-app-cat="anime" class="app-tile rounded-full px-3.5 py-2 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-[#A855F7] shadow-[0_0_8px_#A855F7] shrink-0"></span>
+            <span class="text-xs font-bold text-slate-100">Tubi</span>
+          </div>
+          <div data-app-cat="anime" class="app-tile rounded-full px-3.5 py-2 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-[#FDE047] shadow-[0_0_8px_#FDE047] shrink-0"></span>
+            <span class="text-xs font-bold text-slate-100">Pluto TV</span>
+          </div>
+          <div data-app-cat="players" class="app-tile rounded-full px-3.5 py-2 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-[#0EA5E9] shadow-[0_0_8px_#0EA5E9] shrink-0"></span>
+            <span class="text-xs font-bold text-slate-100">Kodi</span>
+          </div>
+          <div data-app-cat="players" class="app-tile rounded-full px-3.5 py-2 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-[#8B5CF6] shadow-[0_0_8px_#8B5CF6] shrink-0"></span>
+            <span class="text-xs font-bold text-slate-100">Stremio</span>
+          </div>
+          <div data-app-cat="players" class="app-tile rounded-full px-3.5 py-2 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-[#F59E0B] shadow-[0_0_8px_#F59E0B] shrink-0"></span>
+            <span class="text-xs font-bold text-slate-100">Plex</span>
+          </div>
+          <div data-app-cat="all" class="app-tile rounded-full px-3.5 py-2 flex items-center gap-2 border-[#2EE8D6]/35 bg-teal-500/10">
+            <span class="w-2 h-2 rounded-full bg-[#2EE8D6] shadow-[0_0_8px_#2EE8D6] shrink-0"></span>
+            <span class="text-xs font-extrabold text-[#2EE8D6]">&amp; More</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- PART B: 3 Clean, Uncluttered Device Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-5">
+        <!-- Card 1: Streaming Boxes & Sticks -->
+        <div class="hw-card rounded-2xl p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <div class="w-10 h-10 rounded-xl bg-teal-500/15 border border-teal-400/35 flex items-center justify-center text-[#2EE8D6]">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="7" width="20" height="10" rx="2.5" />
+                  <circle cx="7" cy="12" r="1.2" fill="currentColor" />
+                  <path d="M12 12h6" stroke-linecap="round" />
+                </svg>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase bg-emerald-500/20 text-emerald-300 border border-emerald-400/35">Live Now</span>
+            </div>
+            <h3 class="text-base font-extrabold text-white">Streaming Boxes &amp; Sticks</h3>
+            <p class="mt-2 text-xs sm:text-sm text-slate-300 leading-relaxed">
+              <strong class="text-white">Nvidia Shield &amp; Pro</strong>, <strong class="text-white">Fire TV Stick 4K / Max / Cube</strong>, <strong class="text-white">Google TV Streamer 4K</strong>, <strong class="text-white">Walmart Onn 4K Pro</strong>, Chromecast, Xiaomi, and more Android TV boxes.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 2: Smart TVs & Android Mobile -->
+        <div class="hw-card rounded-2xl p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <div class="w-10 h-10 rounded-xl bg-blue-500/15 border border-blue-400/35 flex items-center justify-center text-sky-300">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="4" width="20" height="13" rx="2" />
+                  <path d="M8 21h8M12 17v4" stroke-linecap="round" />
+                </svg>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase bg-emerald-500/20 text-emerald-300 border border-emerald-400/35">Live Now</span>
+            </div>
+            <h3 class="text-base font-extrabold text-white">Smart TVs, Phones &amp; Tablets</h3>
+            <p class="mt-2 text-xs sm:text-sm text-slate-300 leading-relaxed">
+              Built-in <strong class="text-white">Google TV, Android TV &amp; Fire TV</strong> sets (Sony, Hisense, TCL &amp; more), plus <strong class="text-white">Android phones &amp; tablets</strong> (Samsung, Pixel &amp; Android 8.0+).
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 3: Official App Stores Roadmap -->
+        <div class="hw-card rounded-2xl p-5 flex flex-col justify-between border-[#2481F2]/35">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <div class="w-10 h-10 rounded-xl bg-purple-500/15 border border-purple-400/35 flex items-center justify-center text-purple-300">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+                  <line x1="3" y1="6" x2="21" y2="6" />
+                  <path d="M16 10a4 4 0 0 1-8 0" />
+                </svg>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase bg-blue-500/20 text-sky-300 border border-blue-400/35">Roadmap</span>
+            </div>
+            <h3 class="text-base font-extrabold text-white">Official App Stores</h3>
+            <p class="mt-2 text-xs sm:text-sm text-slate-300 leading-relaxed">
+              <strong class="text-[#2EE8D6]">Google Play Store</strong> (Coming Soon) and <strong class="text-sky-300">Apple TV 4K &amp; iOS</strong> (Coming Later). Direct APK install works today with built-in updates.
+            </p>
+          </div>
+          <button onclick="openNotifyModal('Google Play & Apple App Store')"
+            class="mt-3.5 w-full py-2 px-3 rounded-xl bg-teal-500/15 border border-teal-400/45 hover:border-[#2EE8D6] text-xs font-extrabold text-[#2EE8D6] transition cursor-pointer">
+            🔔 Notify Me at Launch
+          </button>
+        </div>
+      </div>
+
+      <!-- PART C: Detailed Full Surround Sound & Home Theater Audio Bar -->
+      <div class="rounded-2xl bg-gradient-to-r from-[#091529] via-[#0B1B34] to-[#081924] border border-[#2EE8D6]/30 px-5 py-4 flex flex-col lg:flex-row lg:items-center justify-between gap-4 shadow-[0_12px_36px_rgba(0,0,0,0.45)]">
+        <div class="flex items-start sm:items-center gap-3.5">
+          <div class="w-10 h-10 rounded-xl bg-teal-500/15 border border-teal-400/40 flex items-center justify-center text-[#2EE8D6] shrink-0">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+              <path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14" stroke-linecap="round" />
+            </svg>
+          </div>
+          <div>
+            <div class="text-sm font-extrabold text-white">Full Surround Sound &amp; Home Theater Audio Preserved</div>
+            <p class="text-xs text-[#94A3B8] mt-0.5 leading-relaxed">
+              Unlike filters that force stereo downmixing, PureStream keeps native multi-channel and spatial audio intact across soundbars, AV receivers, and TV speakers.
+            </p>
+          </div>
+        </div>
+        <div class="flex flex-wrap gap-1.5 shrink-0 lg:max-w-md lg:justify-end">
+          <span class="px-2.5 py-1 rounded-full bg-[#050810]/90 border border-teal-400/35 text-[11px] font-bold text-teal-200">Dolby Atmos</span>
+          <span class="px-2.5 py-1 rounded-full bg-[#050810]/90 border border-sky-400/35 text-[11px] font-bold text-sky-200">DTS:X</span>
+          <span class="px-2.5 py-1 rounded-full bg-[#050810]/90 border border-[#1D2D4A] text-[11px] font-bold text-slate-200">5.1 &amp; 7.1+ Surround</span>
+          <span class="px-2.5 py-1 rounded-full bg-[#050810]/90 border border-[#1D2D4A] text-[11px] font-bold text-slate-200">Soundbars &amp; AVRs</span>
+          <span class="px-2.5 py-1 rounded-full bg-teal-500/15 border border-teal-400/35 text-[11px] font-extrabold text-[#2EE8D6]">&amp; More</span>
+        </div>
       </div>
     </div>
   </section>
@@ -686,9 +851,9 @@
               <path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14" stroke-linecap="round" />
             </svg>
           </div>
-          <h3 class="text-base sm:text-lg font-extrabold text-white">Full Surround Sound &amp; Spatial Audio</h3>
+          <h3 class="text-base sm:text-lg font-extrabold text-white">Full Surround Sound Kept Intact</h3>
           <p class="mt-2 text-sm text-[#94A3B8] leading-relaxed">
-            Preserves native <strong class="text-slate-200">5.1, 7.1+, Dolby Atmos, and DTS:X</strong> audio on soundbars, AV receivers, and TV speakers with zero quality downgrade.
+            Your soundbar, AV receiver, or home theater stays in rich, native spatial surround sound—never downgraded to flat stereo.
           </p>
         </div>
 
@@ -730,15 +895,15 @@
 
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
         <!-- Left 7 cols: PWYW Download Card -->
-        <div class="lg:col-span-7 glass-card rounded-3xl p-5 sm:p-8 border-[#2EE8D6]/30 flex flex-col justify-between gap-6">
+        <div id="pwywDownloadCard" class="lg:col-span-7 glass-card rounded-3xl p-5 sm:p-8 border-[#2EE8D6]/30 flex flex-col justify-between gap-6">
           <div class="flex items-center gap-3.5 sm:gap-4">
             <img alt="PureStream Logo" class="ps-logo-img w-14 h-14 shrink-0" />
             <div class="min-w-0">
               <div class="flex flex-wrap items-center gap-2">
-                <h3 class="text-lg sm:text-xl font-extrabold text-white">PureStream for Android TV</h3>
+                <h3 class="text-lg sm:text-xl font-extrabold text-white">PureStream for TV, Sticks &amp; Android</h3>
                 <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase bg-emerald-500/20 text-emerald-300 border border-emerald-400/35" data-config-version>v8.26</span>
               </div>
-              <p class="text-xs text-[#94A3B8] mt-0.5">Nvidia Shield • Google TV • Chromecast • Sony / Hisense / TCL • Onn 4K</p>
+              <p class="text-xs text-[#94A3B8] mt-0.5">Fire TV Sticks • Nvidia Shield • Google TV • Android Boxes • Android Phones &amp; More</p>
             </div>
           </div>
 
@@ -749,9 +914,9 @@
             </label>
             <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5">
               <button onclick="selectPwyw(0)" data-pwyw="0"
-                class="pwyw-pill px-3 py-2.5 rounded-xl bg-teal-500/20 border-2 border-[#2EE8D6] text-center cursor-pointer transition">
+                class="pwyw-pill px-3 py-2.5 rounded-xl bg-[#070B16] border border-[#1D2D4A] hover:border-[#2EE8D6]/60 text-center cursor-pointer transition">
                 <div class="text-lg font-extrabold text-white leading-tight">$0</div>
-                <div class="text-[10.5px] font-semibold text-[#2EE8D6]">Free</div>
+                <div class="text-[10.5px] font-semibold text-[#94A3B8]">Free</div>
               </button>
               <button onclick="selectPwyw(1)" data-pwyw="1"
                 class="pwyw-pill px-3 py-2.5 rounded-xl bg-[#070B16] border border-[#1D2D4A] hover:border-[#2EE8D6]/60 text-center cursor-pointer transition">
@@ -759,9 +924,9 @@
                 <div class="text-[10.5px] font-semibold text-[#94A3B8]">Tip</div>
               </button>
               <button onclick="selectPwyw(5)" data-pwyw="5"
-                class="pwyw-pill px-3 py-2.5 rounded-xl bg-[#070B16] border border-[#1D2D4A] hover:border-[#2EE8D6]/60 text-center cursor-pointer transition">
+                class="pwyw-pill px-3 py-2.5 rounded-xl bg-teal-500/20 border-2 border-[#2EE8D6] text-center cursor-pointer transition">
                 <div class="text-lg font-extrabold text-white leading-tight">$5</div>
-                <div class="text-[10.5px] font-semibold text-[#94A3B8]">Hosting</div>
+                <div class="text-[10.5px] font-semibold text-[#2EE8D6]">Hosting</div>
               </button>
               <button onclick="selectPwyw(10)" data-pwyw="10"
                 class="pwyw-pill px-3 py-2.5 rounded-xl bg-[#070B16] border border-[#1D2D4A] hover:border-[#2EE8D6]/60 text-center cursor-pointer transition">
@@ -779,36 +944,32 @@
 
           <!-- Impact Note -->
           <div class="rounded-2xl bg-[#070C18] border border-[#1D2D4A] p-4 flex items-start gap-3">
-            <span id="pwywImpactIcon" class="text-xl shrink-0">💙</span>
+            <span id="pwywImpactIcon" class="text-xl shrink-0">⚡</span>
             <div>
               <div id="pwywImpactTitle" class="text-xs font-extrabold uppercase tracking-wider text-[#2EE8D6]">
-                Full App Unlocked — Zero Guilt, Zero Paywalls
+                $5 Hosting Support — Huge Help!
               </div>
               <p id="pwywImpactDesc" class="text-xs text-slate-300 mt-1 leading-relaxed">
-                Start at $0 with every filter enabled. If PureStream makes movie night better for your family, you can support the developer anytime right inside the TV app.
+                Directly helps a solo developer cover monthly cloud hosting and ongoing maintenance fees.
               </p>
             </div>
           </div>
 
-          <!-- Primary Action + Downloader Short-Code Copy -->
+          <!-- Single Primary CTA + Zero-Signup Note (Downloader Code Revealed After Clicking Download) -->
           <div class="space-y-3">
-            <button onclick="openDownloadModal()"
+            <button id="pwywSubmitBtn" onclick="openDownloadModal()"
               class="btn-pure w-full py-3.5 px-5 rounded-2xl text-sm sm:text-base font-extrabold text-[#050810] flex items-center justify-center gap-2.5 cursor-pointer">
               <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
                 <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 19h16" stroke-linecap="round" stroke-linejoin="round" />
               </svg>
-              <span id="pwywBtnLabel">Download PureStream for Android TV — Free</span>
+              <span id="pwywBtnLabel">Support with $5 &amp; Download PureStream</span>
             </button>
 
             <div class="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-[#070C18] border border-[#1D2D4A] px-4 py-2.5 text-xs">
               <span class="text-[#94A3B8]">
-                📺 TV Downloader Code:
-                <strong class="font-mono text-white tracking-wider ml-1" data-config-downloader-code>1125485</strong>
+                🔒 <strong class="text-slate-200">No email, account, or personal info required.</strong>
               </span>
-              <button onclick="copyDownloaderCode()"
-                class="px-3 py-1.5 rounded-lg bg-teal-500/10 border border-teal-400/35 hover:border-[#2EE8D6] text-[#2EE8D6] font-bold cursor-pointer transition">
-                📋 Copy Code
-              </button>
+              <span class="text-[11px] font-semibold text-[#2EE8D6]">Reveals Direct APK + 7-Digit TV Code</span>
             </div>
           </div>
         </div>
@@ -818,23 +979,42 @@
           <!-- Ko-fi Founding Membership Callout Card -->
           <div class="glass-card rounded-3xl p-5 sm:p-6 border-[#2481F2]/45 bg-gradient-to-br from-[#0D1A35] via-[#0B1222] to-[#081924] flex flex-col justify-between">
             <div>
-              <div class="flex items-center justify-between gap-2 mb-2.5">
+              <div class="flex items-center justify-between gap-2 mb-3">
                 <span class="px-2.5 py-1 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-blue-500/20 text-sky-300 border border-blue-400/40">
-                  Ko-fi Memberships
+                  Support Monthly on Ko-fi
                 </span>
-                <span class="text-xs font-extrabold text-[#2EE8D6]">$3 / $7 / $12 mo</span>
+                <span class="text-xs font-extrabold text-[#2EE8D6]">3 Tiers</span>
               </div>
-              <h3 class="text-base sm:text-lg font-extrabold text-white leading-snug">
-                Want Early Access to PureSuite Pro?
+              <h3 class="text-base sm:text-lg font-extrabold text-white leading-snug mb-3">
+                PureSuite Memberships
               </h3>
-              <p class="mt-1.5 text-xs text-slate-300 leading-relaxed">
-                Join our Ko-fi Founding Pass for priority movie/show requests, early beta builds of <strong class="text-white">PureProtect, PureClean, PureVault &amp; PureCall</strong>, and a permanently locked-in Founding Member rate.
-              </p>
+              <div class="space-y-2 text-xs">
+                <div class="rounded-xl bg-[#070C18]/90 border border-[#1D2D4A] px-3 py-2">
+                  <div class="flex items-center justify-between font-extrabold text-white">
+                    <span>PureStream Supporter</span>
+                    <span class="text-[#2EE8D6]">$3/mo</span>
+                  </div>
+                  <div class="text-[11px] text-[#94A3B8] mt-0.5">Helps fund servers, dev updates &amp; priority title requests</div>
+                </div>
+                <div class="rounded-xl bg-[#070C18]/90 border border-[#1D2D4A] px-3 py-2">
+                  <div class="flex items-center justify-between font-extrabold text-white">
+                    <span>PureSuite Insider</span>
+                    <span class="text-sky-300">$7/mo</span>
+                  </div>
+                  <div class="text-[11px] text-[#94A3B8] mt-0.5">Early beta access to PureProtect, PureClean, PureVault &amp; PureCall</div>
+                </div>
+                <div class="rounded-xl bg-[#070C18]/90 border border-[#2481F2]/45 px-3 py-2">
+                  <div class="flex items-center justify-between font-extrabold text-white">
+                    <span>Founding Family Pass</span>
+                    <span class="text-amber-300">$12/mo</span>
+                  </div>
+                  <div class="text-[11px] text-[#94A3B8] mt-0.5">All-access household pass + locked-in founding rate</div>
+                </div>
+              </div>
             </div>
             <a id="kofiMembershipLink" href="https://ko-fi.com/puresuite/tiers" target="_blank" rel="noopener noreferrer"
               class="tap-target mt-4 w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-sky-500/20 border border-sky-400/55 hover:border-[#2EE8D6] text-xs font-extrabold text-sky-100 transition">
-              <span>☕ Join on Ko-fi ($3 / $7 / $12 tiers)</span>
-              <span>→</span>
+              <span>View Membership Tiers on Ko-fi ↗</span>
             </a>
           </div>
 
@@ -881,82 +1061,123 @@
                 </span>
               </div>
               <p class="text-xs text-[#94A3B8] leading-relaxed">
-                Dedicated Apple TV (tvOS) &amp; iOS companion app is planned next on our roadmap. Join the waitlist for early test invites.
+                Apple TV 4K &amp; iOS support is planned next on our roadmap. Join the launch list to be notified first.
               </p>
             </div>
             <button onclick="openNotifyModal('Apple App Store / Apple TV')"
               class="mt-3.5 w-full py-2.5 px-4 rounded-xl bg-[#070C18] border border-[#1D2D4A] hover:border-[#2481F2] text-xs font-bold text-sky-200 transition cursor-pointer">
-              🔔 Notify Me for Apple TV
+              🔔 Join Apple TV Waitlist
             </button>
           </div>
         </div>
       </div>
 
-      <!-- 2-Tab Simple 3-Step Setup Guide (#setup) -->
-      <div id="setup" class="mt-12 glass-card rounded-3xl p-5 sm:p-8 scroll-mt-20">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+      <!-- Official Source Only Anti-Tampering Security Banner -->
+      <div class="mt-6 rounded-2xl bg-[#070C18]/95 border border-amber-400/35 px-5 py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex items-start sm:items-center gap-3">
+          <span class="text-lg shrink-0">🛡️</span>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            <strong class="text-amber-200">Official Source Only:</strong> PureStream is distributed exclusively through this official website, official GitHub Releases, and future official store listings. Never install unofficial APK mirrors.
+          </p>
+        </div>
+        <button onclick="openLegalModal()"
+          class="shrink-0 px-3.5 py-2 rounded-xl bg-amber-500/10 border border-amber-400/35 hover:border-amber-300 text-[11px] font-bold text-amber-200 transition cursor-pointer">
+          View Security Policy
+        </button>
+      </div>
+
+      <!-- Super-Simple, Everyday-User 2-Tab Setup Guide (#setup) -->
+      <div id="setup" class="mt-10 glass-card rounded-3xl p-5 sm:p-8 scroll-mt-20">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6 pb-5 border-b border-[#1D2D4A]/80">
           <div>
-            <span class="text-[11px] font-bold uppercase tracking-widest text-[#2EE8D6]">Up &amp; Running in 2 Minutes</span>
-            <h3 class="text-xl sm:text-2xl font-extrabold text-white mt-1">Easy 3-Step Android TV Setup</h3>
+            <span class="inline-block px-2.5 py-0.5 rounded-full bg-teal-500/10 border border-teal-400/35 text-[#2EE8D6] text-[10.5px] font-extrabold uppercase tracking-wider mb-1.5">
+              2-Minute Setup
+            </span>
+            <h3 class="text-xl sm:text-2xl font-extrabold text-white">How to Install PureStream</h3>
+            <p class="text-xs sm:text-sm text-[#94A3B8] mt-0.5">Pick your device below for simple, step-by-step instructions.</p>
           </div>
-          <div class="grid grid-cols-2 sm:inline-flex gap-2">
+          <div class="flex flex-wrap gap-2">
             <button id="tabBtn-downloader" onclick="switchSetupTab('downloader')"
               class="setup-tab-btn px-4 py-2.5 rounded-xl bg-teal-500/20 border-2 border-[#2EE8D6] text-xs sm:text-sm font-bold text-white transition cursor-pointer">
-              📺 Downloader Code
+              📺 TV &amp; Streaming Stick (Downloader App)
             </button>
-            <button id="tabBtn-usb" onclick="switchSetupTab('usb')"
+            <button id="tabBtn-mobile" onclick="switchSetupTab('mobile')"
               class="setup-tab-btn px-4 py-2.5 rounded-xl bg-[#070C18] border border-[#1D2D4A] hover:border-[#2EE8D6]/50 text-xs sm:text-sm font-bold text-slate-300 transition cursor-pointer">
-              💾 Direct APK
+              📱 Android Phone or Tablet
             </button>
           </div>
         </div>
 
-        <!-- Tab 1: Downloader Code on TV -->
+        <!-- Tab 1: TV & Streaming Stick (Downloader App) -->
         <div id="setupPanel-downloader" class="setup-panel grid grid-cols-1 md:grid-cols-3 gap-4">
           <div class="rounded-2xl bg-[#070C18] border border-[#1D2D4A] p-5">
             <div class="w-8 h-8 rounded-lg bg-teal-500/15 border border-teal-400/40 text-[#2EE8D6] font-extrabold text-sm flex items-center justify-center mb-3">1</div>
-            <h4 class="text-sm font-extrabold text-white">Open Downloader on TV</h4>
+            <h4 class="text-sm font-extrabold text-white">Get the Free Downloader App</h4>
             <p class="mt-1.5 text-xs text-[#94A3B8] leading-relaxed">
-              Install the free <strong>Downloader by AFTVnews</strong> app from your TV's Play Store, open it, and type short-code <strong class="font-mono text-[#2EE8D6]" data-config-downloader-code>1125485</strong>.
+              Open your TV's App Store, search for <strong class="text-slate-200">"Downloader by AFTVnews"</strong>, and install it. Then allow Downloader to install apps in your TV Settings:
             </p>
+            <ul class="mt-2 space-y-1 text-[11px] text-slate-400 leading-snug">
+              <li><strong class="text-slate-200">Fire TV:</strong> Settings → My Fire TV → Developer Options → Install Unknown Apps → Downloader ON</li>
+              <li><strong class="text-slate-200">Android / Google TV:</strong> Settings → Apps → Security &amp; Restrictions → Unknown Sources → Downloader ON</li>
+            </ul>
           </div>
-          <div class="rounded-2xl bg-[#070C18] border border-[#1D2D4A] p-5">
-            <div class="w-8 h-8 rounded-lg bg-teal-500/15 border border-teal-400/40 text-[#2EE8D6] font-extrabold text-sm flex items-center justify-center mb-3">2</div>
-            <h4 class="text-sm font-extrabold text-white">Install &amp; Grant Permissions</h4>
-            <p class="mt-1.5 text-xs text-[#94A3B8] leading-relaxed">
-              Tap <strong>Install</strong>, open PureStream, and follow the quick guided setup to allow playback detection and on-screen status pills.
-            </p>
+
+          <div class="rounded-2xl bg-[#070C18] border border-[#1D2D4A] p-5 flex flex-col justify-between gap-3">
+            <div>
+              <div class="w-8 h-8 rounded-lg bg-teal-500/15 border border-teal-400/40 text-[#2EE8D6] font-extrabold text-sm flex items-center justify-center mb-3">2</div>
+              <h4 class="text-sm font-extrabold text-white">Enter Your 7-Digit PureStream Code</h4>
+              <p class="mt-1.5 text-xs text-[#94A3B8] leading-relaxed">
+                Open <strong class="text-slate-200">Downloader</strong>, tap the address bar (or the <strong class="text-slate-200">#</strong> number pad), type the 7-digit code below, and press <strong class="text-slate-200">Go</strong>.
+              </p>
+            </div>
+            <!-- Locked state (default until Download CTA clicked) -->
+            <div id="setupCodeLocked" class="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-[#050810] border border-[#1D2D4A] px-3 py-2">
+              <span class="font-mono text-xs font-bold text-slate-400 tracking-widest">Code: •••••••</span>
+              <button onclick="scrollToDownloadAndPulse()"
+                class="px-2.5 py-1.5 rounded-lg bg-teal-500/15 border border-teal-400/40 hover:border-[#2EE8D6] text-[11px] font-extrabold text-[#2EE8D6] transition cursor-pointer">
+                🔓 Unlock Code →
+              </button>
+            </div>
+            <!-- Unlocked state (auto-revealed after clicking Download) -->
+            <div id="setupCodeUnlocked" class="hidden flex flex-wrap items-center justify-between gap-2 rounded-xl bg-emerald-500/10 border border-emerald-400/45 px-3 py-2">
+              <span class="font-mono text-xs font-extrabold text-emerald-200 tracking-wider">Code: <span data-config-downloader-code>1125485</span></span>
+              <button onclick="copyDownloaderCode()"
+                class="px-2.5 py-1.5 rounded-lg bg-emerald-500/20 border border-emerald-400/50 hover:border-emerald-300 text-[11px] font-extrabold text-emerald-100 transition cursor-pointer">
+                📋 Copy Code
+              </button>
+            </div>
           </div>
+
           <div class="rounded-2xl bg-[#070C18] border border-[#1D2D4A] p-5">
             <div class="w-8 h-8 rounded-lg bg-teal-500/15 border border-teal-400/40 text-[#2EE8D6] font-extrabold text-sm flex items-center justify-center mb-3">3</div>
-            <h4 class="text-sm font-extrabold text-white">Pick Filters &amp; Press Play</h4>
+            <h4 class="text-sm font-extrabold text-white">Install &amp; Press Play</h4>
             <p class="mt-1.5 text-xs text-[#94A3B8] leading-relaxed">
-              Run the 1-click Audio Setup Wizard, toggle your preferred filters, and press play on any movie or show—PureStream protects it automatically.
+              Select <strong class="text-slate-200">Install → Open</strong>, turn on the two quick permissions inside PureStream, pick your filters, and enjoy movie night!
             </p>
           </div>
         </div>
 
-        <!-- Tab 2: Direct APK -->
-        <div id="setupPanel-usb" class="setup-panel hidden grid grid-cols-1 md:grid-cols-3 gap-4">
+        <!-- Tab 2: Android Phone or Tablet -->
+        <div id="setupPanel-mobile" class="setup-panel hidden grid grid-cols-1 md:grid-cols-3 gap-4">
           <div class="rounded-2xl bg-[#070C18] border border-[#1D2D4A] p-5">
             <div class="w-8 h-8 rounded-lg bg-blue-500/15 border border-blue-400/40 text-sky-300 font-extrabold text-sm flex items-center justify-center mb-3">1</div>
-            <h4 class="text-sm font-extrabold text-white">Download the APK File</h4>
+            <h4 class="text-sm font-extrabold text-white">Tap Download Above</h4>
             <p class="mt-1.5 text-xs text-[#94A3B8] leading-relaxed">
-              Tap the Download button above on your phone or computer to save the latest PureStream <span data-config-version>v8.26</span> installer file.
+              Click the Download button in the section above to save <strong class="text-slate-200">PureStream.apk</strong> (<span data-config-version>v8.26</span>) directly to your device.
             </p>
           </div>
           <div class="rounded-2xl bg-[#070C18] border border-[#1D2D4A] p-5">
             <div class="w-8 h-8 rounded-lg bg-blue-500/15 border border-blue-400/40 text-sky-300 font-extrabold text-sm flex items-center justify-center mb-3">2</div>
-            <h4 class="text-sm font-extrabold text-white">Send to TV via USB or Wi-Fi</h4>
+            <h4 class="text-sm font-extrabold text-white">Open &amp; Install</h4>
             <p class="mt-1.5 text-xs text-[#94A3B8] leading-relaxed">
-              Copy to a USB flash drive or use <strong>Send Files to TV</strong> to transfer the file, then select it with your TV remote to install.
+              Tap the finished download notification to install. If Android asks, tap <strong class="text-slate-200">Settings → Allow from this source</strong> for your browser.
             </p>
           </div>
           <div class="rounded-2xl bg-[#070C18] border border-[#1D2D4A] p-5">
             <div class="w-8 h-8 rounded-lg bg-blue-500/15 border border-blue-400/40 text-sky-300 font-extrabold text-sm flex items-center justify-center mb-3">3</div>
-            <h4 class="text-sm font-extrabold text-white">Quick Setup &amp; Movie Night</h4>
+            <h4 class="text-sm font-extrabold text-white">Toggle Filters &amp; Stream</h4>
             <p class="mt-1.5 text-xs text-[#94A3B8] leading-relaxed">
-              Open PureStream, complete the quick audio check, and enjoy automatic future updates directly inside the app.
+              Open PureStream, enable your two quick permissions, choose your language &amp; scene filters, and start watching cleanly.
             </p>
           </div>
         </div>
@@ -1152,11 +1373,11 @@
                   <path d="M24 14L26.5 21.5L34 24L26.5 26.5L24 34L21.5 26.5L14 24L21.5 21.5L24 14Z" fill="#2EE8D6" />
                 </svg>
               </div>
-              <span class="px-2.5 py-1 rounded-full text-[10px] font-extrabold uppercase bg-teal-500/15 text-[#2EE8D6] border border-teal-400/35">Windows</span>
+              <span class="px-2.5 py-1 rounded-full text-[10px] font-extrabold uppercase bg-teal-500/15 text-[#2EE8D6] border border-teal-400/35">Windows &amp; Android</span>
             </div>
             <h3 class="text-lg font-extrabold text-white">PureClean</h3>
             <p class="mt-1.5 text-xs sm:text-sm text-[#94A3B8] leading-relaxed">
-              Fast, lightweight PC optimizer that clears hidden junk files, trims startup lag, and frees gigabytes of storage in one click.
+              Fast, lightweight optimizer for PC and Android that clears hidden junk files, trims startup lag, and frees gigabytes of storage in one click.
             </p>
           </div>
           <div class="mt-5 pt-4 border-t border-[#1D2D4A] space-y-2">
@@ -1188,7 +1409,7 @@
                   <path d="M20 22V18.5C20 16.3 21.8 14.5 24 14.5C26.2 14.5 28 16.3 28 18.5V22" stroke="#C084FC" stroke-width="2.6" stroke-linecap="round" />
                 </svg>
               </div>
-              <span class="px-2.5 py-1 rounded-full text-[10px] font-extrabold uppercase bg-purple-500/15 text-purple-300 border border-purple-400/35">Windows</span>
+              <span class="px-2.5 py-1 rounded-full text-[10px] font-extrabold uppercase bg-purple-500/15 text-purple-300 border border-purple-400/35">Windows &amp; Android</span>
             </div>
             <h3 class="text-lg font-extrabold text-white">PureVault</h3>
             <p class="mt-1.5 text-xs sm:text-sm text-[#94A3B8] leading-relaxed">
@@ -1335,17 +1556,17 @@
     // 1. CENTRAL SITE_CONFIG — UPDATE LIVE RELEASE & KO-FI LINKS HERE
     // -------------------------------------------------------------------------
     const SITE_CONFIG = {
-      APK_DOWNLOAD_URL: "https://github.com/YOUR_USERNAME/PureStream/releases/latest/download/PureStream-v8.26.apk",
+      APK_DOWNLOAD_URL: "https://github.com/YOUR_USER/YOUR_REPO/releases/latest/download/PureStream.apk",
       DOWNLOADER_CODE: "1125485",
+      APK_SHA256: "", // Optional: paste SHA-256 checksum to display a verified integrity badge in the download modal
       TIP_URL: "https://ko-fi.com/puresuite",
-      KOFI_MEMBERSHIP_URL: "https://ko-fi.com/puresuite/tiers",
+      MEMBERSHIP_URL: "https://ko-fi.com/puresuite/tiers",
       SITE_BASE_URL: (window.location.origin && window.location.origin !== "null"
         ? window.location.origin + window.location.pathname
         : "https://purestream.pages.dev/"),
       APP_VERSION: "v8.26"
     };
-
-    // -------------------------------------------------------------------------
+    let downloaderCodeUnlocked = false;
     // 2. ORIGINAL PURESTREAM LOGO (EXACT BASE64 WEBP DATA URI)
     // -------------------------------------------------------------------------
     const PURESTREAM_LOGO_DATA_URI = "data:image/webp;base64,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";
@@ -1370,15 +1591,57 @@
         el.textContent = SITE_CONFIG.DOWNLOADER_CODE;
       });
       const kofiLink = document.getElementById('kofiMembershipLink');
-      if (kofiLink) kofiLink.href = SITE_CONFIG.KOFI_MEMBERSHIP_URL;
+      if (kofiLink) kofiLink.href = SITE_CONFIG.MEMBERSHIP_URL;
+
+      try {
+        if (window.sessionStorage && window.sessionStorage.getItem('ps_code_unlocked') === '1') {
+          revealDownloaderCodeInSetup();
+        }
+      } catch (_) {}
+    }
+
+    function revealDownloaderCodeInSetup() {
+      downloaderCodeUnlocked = true;
+      try { window.sessionStorage && window.sessionStorage.setItem('ps_code_unlocked', '1'); } catch (_) {}
+      const lockedEl = document.getElementById('setupCodeLocked');
+      const unlockedEl = document.getElementById('setupCodeUnlocked');
+      if (lockedEl) lockedEl.classList.add('hidden');
+      if (unlockedEl) unlockedEl.classList.remove('hidden');
+    }
+
+    function scrollToDownloadAndPulse() {
+      const card = document.getElementById('pwywDownloadCard') || document.getElementById('download');
+      if (card) {
+        card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        card.style.boxShadow = '0 0 0 3px rgba(46, 232, 214, 0.85), 0 0 42px rgba(46, 232, 214, 0.35)';
+        setTimeout(() => { card.style.boxShadow = ''; }, 1600);
+      }
+      showToast('🔓 Click Download ($0+ or Tip) to reveal your 7-digit TV Downloader code!');
+    }
+
+    function filterCompatApps(category) {
+      document.querySelectorAll('.compat-tab-btn').forEach(btn => {
+        const isCurrent = btn.dataset.compatTab === category;
+        btn.className = isCurrent
+          ? 'compat-tab-btn px-3 py-1.5 rounded-xl bg-teal-500/20 border border-[#2EE8D6] text-xs font-bold text-white transition cursor-pointer'
+          : 'compat-tab-btn px-3 py-1.5 rounded-xl bg-[#070C18] border border-[#1D2D4A] hover:border-[#2EE8D6]/50 text-xs font-bold text-slate-300 transition cursor-pointer';
+      });
+      document.querySelectorAll('#compatAppGrid [data-app-cat]').forEach(tile => {
+        const cat = tile.dataset.appCat;
+        const show = category === 'all' || cat === category || cat === 'all';
+        tile.classList.toggle('hidden', !show);
+      });
     }
 
     // -------------------------------------------------------------------------
-    // 3. MOBILE HAMBURGER DRAWER (< 820px)
+    // 3. MOBILE DRAWER, TOASTS & CLIPBOARD UTILITIES (iFrame-Safe)
     // -------------------------------------------------------------------------
+    let toastTimer = null;
+
     function openMobileDrawer() {
       const drawer = document.getElementById('mobileDrawer');
       const btn = document.getElementById('mobileMenuBtn');
+      if (!drawer) return;
       drawer.classList.remove('hidden');
       requestAnimationFrame(() => drawer.classList.add('mobile-drawer-open'));
       if (btn) btn.setAttribute('aria-expanded', 'true');
@@ -1388,272 +1651,197 @@
     function closeMobileDrawer() {
       const drawer = document.getElementById('mobileDrawer');
       const btn = document.getElementById('mobileMenuBtn');
+      if (!drawer || drawer.classList.contains('hidden')) return;
       drawer.classList.remove('mobile-drawer-open');
       if (btn) btn.setAttribute('aria-expanded', 'false');
       document.body.style.overflow = '';
-      setTimeout(() => {
-        if (!drawer.classList.contains('mobile-drawer-open')) {
-          drawer.classList.add('hidden');
-        }
-      }, 240);
+      setTimeout(() => drawer.classList.add('hidden'), 240);
     }
 
-    // -------------------------------------------------------------------------
-    // 4. TOAST & IFRAME-SAFE CLIPBOARD (document.execCommand('copy'))
-    // -------------------------------------------------------------------------
-    let toastTimeout = null;
-    function showToast(message) {
-      const toast = document.getElementById('siteToast');
-      toast.textContent = message;
-      toast.classList.remove('hidden');
-      clearTimeout(toastTimeout);
-      toastTimeout = setTimeout(() => toast.classList.add('hidden'), 3400);
+    function showToast(msg) {
+      if (!msg) return;
+      const el = document.getElementById('siteToast');
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.add('hidden'), 3400);
     }
 
-    function copyToClipboard(text, successMsg) {
+    function copyToClipboard(text, successToast) {
+      let copied = false;
       try {
         const ta = document.createElement('textarea');
         ta.value = text;
         ta.setAttribute('readonly', '');
         ta.style.position = 'fixed';
         ta.style.left = '-9999px';
-        ta.style.opacity = '0';
+        ta.style.top = '0';
         document.body.appendChild(ta);
-        ta.focus();
         ta.select();
         ta.setSelectionRange(0, text.length);
-        document.execCommand('copy');
+        copied = document.execCommand('copy');
         document.body.removeChild(ta);
-        if (successMsg) showToast(successMsg);
-      } catch (_) {
-        if (successMsg) showToast(successMsg);
+      } catch (_) {}
+
+      if (!copied && navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).catch(() => {});
       }
+      if (successToast) showToast(successToast);
     }
 
     function copyDownloaderCode() {
-      copyToClipboard(
-        SITE_CONFIG.DOWNLOADER_CODE,
-        `✅ Downloader code ${SITE_CONFIG.DOWNLOADER_CODE} copied!`
-      );
+      copyToClipboard(SITE_CONFIG.DOWNLOADER_CODE, `✅ Copied 7-digit TV Downloader code: ${SITE_CONFIG.DOWNLOADER_CODE}`);
     }
 
     // -------------------------------------------------------------------------
-    // 5. REAL AUDIBLE WEB AUDIO API + LIVING-ROOM FILTER DEMO ENGINE
-    //    (Works on iOS Safari even with Silent Switch ON, Android Chrome & Desktop)
+    // 4. AUDIBLE WEB AUDIO ENGINE & LIVE LIVING-ROOM DEMO STATE
     // -------------------------------------------------------------------------
-    const SIM_DURATION = 24.0;
-    const NUM_BARS = 26;
+    const SIM_DURATION = 25.0;
+    const NUM_BARS = 18;
 
     const simState = {
       playing: false,
       soundEnabled: true,
       hasStartedOnce: false,
       time: 0.0,
+      lastFrameTs: performance.now(),
+      skipNoticeUntil: 0,
+      skipNoticeLabel: '',
+      lastHudKey: '',
+      lastSpokenCueKey: '',
+      lastBeatStep: -1,
+      lastUnfilteredBeepStep: -1,
       filters: {
         language: true,
         nudity: true,
         violence: true,
       },
-      lastFrameTs: 0,
-      lastHudKey: '',
-      skipNoticeUntil: 0,
-      skipNoticeLabel: '',
-      lastSpokenCueKey: '',
-      lastBeatStep: -1,
-      lastUnfilteredBeepStep: -1,
     };
 
-    // Web Audio API Graph
     const audioEngine = {
       ctx: null,
       movieMasterGain: null,
-      padFilter: null,
-      uiGain: null,
-      padOscs: [],
-      isUnlocked: false,
-      isPadRunning: false,
+      padStarted: false,
     };
 
-    /**
-     * Synchronously creates/resumes AudioContext, configures iOS playback audioSession
-     * (bypasses iPhone silent switch), and plays a 1-sample silent unlock buffer.
-     * MUST be called directly inside a user tap/click handler.
-     */
     function unlockWebAudioSync() {
       try {
-        if ('audioSession' in navigator && navigator.audioSession) {
+        if (navigator.audioSession) {
           navigator.audioSession.type = 'playback';
         }
       } catch (_) {}
 
       try {
         const AudioCtx = window.AudioContext || window.webkitAudioContext;
-        if (!AudioCtx) return false;
+        if (!AudioCtx) return;
 
         if (!audioEngine.ctx) {
-          const ctx = new AudioCtx();
-          const movieMasterGain = ctx.createGain();
-          movieMasterGain.gain.setValueAtTime(0.0001, ctx.currentTime);
-          movieMasterGain.connect(ctx.destination);
-
-          const padFilter = ctx.createBiquadFilter();
-          padFilter.type = 'lowpass';
-          padFilter.frequency.setValueAtTime(720, ctx.currentTime);
-          padFilter.Q.setValueAtTime(1.1, ctx.currentTime);
-          padFilter.connect(movieMasterGain);
-
-          const uiGain = ctx.createGain();
-          uiGain.gain.setValueAtTime(0.28, ctx.currentTime);
-          uiGain.connect(ctx.destination);
-
-          audioEngine.ctx = ctx;
-          audioEngine.movieMasterGain = movieMasterGain;
-          audioEngine.padFilter = padFilter;
-          audioEngine.uiGain = uiGain;
+          audioEngine.ctx = new AudioCtx();
+          audioEngine.movieMasterGain = audioEngine.ctx.createGain();
+          audioEngine.movieMasterGain.gain.value = 0.0001;
+          audioEngine.movieMasterGain.connect(audioEngine.ctx.destination);
         }
 
-        const ctx = audioEngine.ctx;
-        if (ctx.state === 'suspended') {
-          ctx.resume().catch(() => {});
+        if (audioEngine.ctx.state === 'suspended') {
+          audioEngine.ctx.resume();
         }
 
-        // Play 1-sample silent unlock buffer synchronously to wake iOS Safari / Android Chrome audio
-        const silentBuf = ctx.createBuffer(1, 1, 22050);
-        const silentSrc = ctx.createBufferSource();
-        silentSrc.buffer = silentBuf;
-        silentSrc.connect(ctx.destination);
-        silentSrc.start(0);
+        // Play silent 1-sample buffer to reliably unlock iOS Safari & Android Chrome audio
+        const buf = audioEngine.ctx.createBuffer(1, 1, 22050);
+        const src = audioEngine.ctx.createBufferSource();
+        src.buffer = buf;
+        src.connect(audioEngine.ctx.destination);
+        src.start(0);
 
-        if (!audioEngine.isPadRunning) {
-          startCinematicPad();
+        // Start subtle warm ambient cinematic pad routed through movieMasterGain
+        if (!audioEngine.padStarted) {
+          audioEngine.padStarted = true;
+          const filter = audioEngine.ctx.createBiquadFilter();
+          filter.type = 'lowpass';
+          filter.frequency.value = 420;
+          filter.connect(audioEngine.movieMasterGain);
+
+          [65.41, 98.0, 130.81].forEach((freq, idx) => {
+            const osc = audioEngine.ctx.createOscillator();
+            const g = audioEngine.ctx.createGain();
+            osc.type = idx === 0 ? 'sine' : 'triangle';
+            osc.frequency.value = freq;
+            g.gain.value = idx === 0 ? 0.16 : 0.06;
+            osc.connect(g);
+            g.connect(filter);
+            osc.start();
+          });
         }
-        audioEngine.isUnlocked = true;
-        return true;
-      } catch (_) {
-        return false;
-      }
+      } catch (_) {}
     }
 
-    /**
-     * Warm ambient cinematic chord pad (D2, A2, D3, F3, A3) continuously routed through movieMasterGain
-     */
-    function startCinematicPad() {
-      const ctx = audioEngine.ctx;
-      if (!ctx || audioEngine.isPadRunning) return;
-      const now = ctx.currentTime;
-      const voices = [
-        { freq: 73.42, type: 'sine', gain: 0.19, detune: 0 },     // D2 cinematic sub
-        { freq: 110.00, type: 'triangle', gain: 0.11, detune: -4 }, // A2 fifth
-        { freq: 146.83, type: 'triangle', gain: 0.10, detune: 4 },  // D3 root
-        { freq: 174.61, type: 'sine', gain: 0.08, detune: -3 },     // F3 minor third
-        { freq: 220.00, type: 'sine', gain: 0.06, detune: 5 },      // A3 shimmer
-      ];
-
-      audioEngine.padOscs = voices.map(v => {
-        const osc = ctx.createOscillator();
-        const g = ctx.createGain();
-        osc.type = v.type;
-        osc.frequency.setValueAtTime(v.freq, now);
-        osc.detune.setValueAtTime(v.detune, now);
-        g.gain.setValueAtTime(v.gain, now);
-        osc.connect(g);
-        g.connect(audioEngine.padFilter);
-        osc.start(now);
-        return { osc, g };
-      });
-      audioEngine.isPadRunning = true;
-    }
-
-    /**
-     * Gentle cinematic pulse + rhythmic dialogue cadence tones routed through movieMasterGain
-     * (so they drop to pure 0.0001 silence right along with the soundtrack when muted!)
-     */
-    function triggerCinematicPulse(stepIndex, isDialogueActive) {
+    function triggerCinematicPulse(beatStep, isDialogueMoment) {
       const ctx = audioEngine.ctx;
       if (!ctx || !audioEngine.movieMasterGain || ctx.state !== 'running') return;
-      const now = ctx.currentTime;
+      try {
+        const now = ctx.currentTime;
+        const notes = [130.81, 146.83, 164.81, 196.0, 164.81, 146.83];
+        const freq = notes[beatStep % notes.length];
 
-      // Subtle low cinematic pulse every 0.5s
-      const pulseOsc = ctx.createOscillator();
-      const pulseGain = ctx.createGain();
-      pulseOsc.type = 'sine';
-      const bassNote = (stepIndex % 8 < 4) ? 73.42 : 65.41; // D2 -> C2 tension shift
-      pulseOsc.frequency.setValueAtTime(bassNote * 1.15, now);
-      pulseOsc.frequency.exponentialRampToValueAtTime(bassNote, now + 0.14);
-      pulseGain.gain.setValueAtTime(0.0001, now);
-      pulseGain.gain.linearRampToValueAtTime(0.18, now + 0.015);
-      pulseGain.gain.exponentialRampToValueAtTime(0.0001, now + 0.34);
-      pulseOsc.connect(pulseGain);
-      pulseGain.connect(audioEngine.movieMasterGain);
-      pulseOsc.start(now);
-      pulseOsc.stop(now + 0.36);
-
-      // Rhythmic vocal formant cadence tone during active dialogue scenes
-      if (isDialogueActive) {
-        const cadenceNotes = [293.66, 329.63, 349.23, 293.66, 392.00, 329.63];
-        const f = cadenceNotes[stepIndex % cadenceNotes.length];
-        const vOsc = ctx.createOscillator();
-        const vFilter = ctx.createBiquadFilter();
-        const vGain = ctx.createGain();
-        vOsc.type = 'triangle';
-        vOsc.frequency.setValueAtTime(f, now);
-        vFilter.type = 'bandpass';
-        vFilter.frequency.setValueAtTime(950, now);
-        vFilter.Q.setValueAtTime(2.5, now);
-        vGain.gain.setValueAtTime(0.0001, now);
-        vGain.gain.linearRampToValueAtTime(0.14, now + 0.02);
-        vGain.gain.exponentialRampToValueAtTime(0.0001, now + 0.2);
-        vOsc.connect(vFilter);
-        vFilter.connect(vGain);
-        vGain.connect(audioEngine.movieMasterGain);
-        vOsc.start(now);
-        vOsc.stop(now + 0.22);
-      }
-    }
-
-    /**
-     * Audible warning beep heard ONLY when Language Filter is OFF during 00:07–00:10
-     * to unmistakably prove the before-and-after difference!
-     */
-    function triggerUnfilteredProfanityTone() {
-      const ctx = audioEngine.ctx;
-      if (!ctx || !audioEngine.movieMasterGain || ctx.state !== 'running' || !simState.soundEnabled) return;
-      const now = ctx.currentTime;
-      const osc = ctx.createOscillator();
-      const g = ctx.createGain();
-      osc.type = 'sawtooth';
-      osc.frequency.setValueAtTime(880, now);
-      osc.frequency.setValueAtTime(740, now + 0.09);
-      g.gain.setValueAtTime(0.0001, now);
-      g.gain.linearRampToValueAtTime(0.22, now + 0.015);
-      g.gain.exponentialRampToValueAtTime(0.0001, now + 0.28);
-      osc.connect(g);
-      g.connect(audioEngine.movieMasterGain);
-      osc.start(now);
-      osc.stop(now + 0.3);
-    }
-
-    /**
-     * Crisp sci-fi skip chime routed directly to uiGain whenever PureStream auto-skips a scene
-     */
-    function triggerSkipChime() {
-      const ctx = audioEngine.ctx;
-      if (!ctx || !audioEngine.uiGain || ctx.state !== 'running' || !simState.soundEnabled) return;
-      const now = ctx.currentTime;
-      [587.33, 880.0, 1174.66].forEach((freq, idx) => {
         const osc = ctx.createOscillator();
         const g = ctx.createGain();
-        const t = now + idx * 0.055;
-        osc.type = 'sine';
-        osc.frequency.setValueAtTime(freq, t);
-        g.gain.setValueAtTime(0.0001, t);
-        g.gain.linearRampToValueAtTime(0.24, t + 0.012);
-        g.gain.exponentialRampToValueAtTime(0.0001, t + 0.22);
+        osc.type = isDialogueMoment ? 'triangle' : 'sine';
+        osc.frequency.setValueAtTime(freq, now);
+
+        g.gain.setValueAtTime(0.001, now);
+        g.gain.exponentialRampToValueAtTime(isDialogueMoment ? 0.14 : 0.1, now + 0.04);
+        g.gain.exponentialRampToValueAtTime(0.001, now + 0.42);
+
         osc.connect(g);
-        g.connect(audioEngine.uiGain);
-        osc.start(t);
-        osc.stop(t + 0.25);
-      });
+        g.connect(audioEngine.movieMasterGain);
+        osc.start(now);
+        osc.stop(now + 0.44);
+      } catch (_) {}
+    }
+
+    function triggerUnfilteredProfanityTone() {
+      const ctx = audioEngine.ctx;
+      if (!ctx || !audioEngine.movieMasterGain || ctx.state !== 'running') return;
+      try {
+        const now = ctx.currentTime;
+        const osc = ctx.createOscillator();
+        const g = ctx.createGain();
+        osc.type = 'sawtooth';
+        osc.frequency.setValueAtTime(520, now);
+        osc.frequency.linearRampToValueAtTime(340, now + 0.24);
+
+        g.gain.setValueAtTime(0.001, now);
+        g.gain.exponentialRampToValueAtTime(0.24, now + 0.02);
+        g.gain.exponentialRampToValueAtTime(0.001, now + 0.26);
+
+        osc.connect(g);
+        g.connect(audioEngine.movieMasterGain);
+        osc.start(now);
+        osc.stop(now + 0.28);
+      } catch (_) {}
+    }
+
+    function triggerSkipChime() {
+      const ctx = audioEngine.ctx;
+      if (!ctx || !simState.soundEnabled || ctx.state !== 'running') return;
+      try {
+        const now = ctx.currentTime;
+        [523.25, 783.99, 1046.5].forEach((freq, idx) => {
+          const osc = ctx.createOscillator();
+          const g = ctx.createGain();
+          osc.type = 'sine';
+          const startAt = now + idx * 0.065;
+          osc.frequency.setValueAtTime(freq, startAt);
+          g.gain.setValueAtTime(0.001, startAt);
+          g.gain.exponentialRampToValueAtTime(0.11, startAt + 0.02);
+          g.gain.exponentialRampToValueAtTime(0.001, startAt + 0.22);
+          osc.connect(g);
+          g.connect(ctx.destination);
+          osc.start(startAt);
+          osc.stop(startAt + 0.24);
+        });
+      } catch (_) {}
     }
 
     /**
@@ -2071,7 +2259,7 @@
     // -------------------------------------------------------------------------
     // 6. PAY-WHAT-YOU-WANT (PWYW) SELECTOR & 2-TAB SETUP GUIDE
     // -------------------------------------------------------------------------
-    let selectedPwywAmount = 0;
+    let selectedPwywAmount = 5;
 
     function updatePwywUi(amount) {
       selectedPwywAmount = Math.max(0, Math.floor(Number(amount) || 0));
@@ -2084,7 +2272,7 @@
         iconEl.textContent = '💙';
         titleEl.textContent = 'Full App Unlocked — Zero Guilt, Zero Paywalls';
         descEl.textContent = 'Start at $0 with every filter enabled. If PureStream makes movie night better for your family, you can support the developer anytime right inside the TV app.';
-        btnLabel.textContent = 'Download PureStream for Android TV — Free';
+        btnLabel.textContent = 'Download PureStream Free ($0)';
       } else if (selectedPwywAmount <= 4) {
         iconEl.textContent = '☕';
         titleEl.textContent = `$${selectedPwywAmount} Indie Tip — Thank You!`;
@@ -2290,24 +2478,24 @@
       },
       pureclean: {
         name: 'PureClean',
-        os: 'Windows',
-        tagline: 'Fast System & Junk Optimizer',
+        os: 'Windows & Android',
+        tagline: 'Fast PC & Android Junk Optimizer',
         priceNote: 'Planned Pro License ($9.99 one-time) — FREE with 3 Founding Invites or Ko-fi Founding Pass',
         accentClass: 'text-[#2EE8D6] border-teal-400/35 bg-teal-500/15',
         highlights: [
-          'Safely sweeps hidden caches, temp files, and browser bloat in seconds.',
-          'Trims heavy background startup apps to speed up boot times.',
-          '100% transparent cleanup previews—never touches personal files.',
+          'Safely sweeps hidden caches, temp files, and app bloat on Windows PCs and Android devices.',
+          'Trims heavy background startup apps to speed up boot and launch times.',
+          '100% transparent cleanup previews—never touches personal photos or files.',
         ],
       },
       purevault: {
         name: 'PureVault',
-        os: 'Windows',
+        os: 'Windows & Android',
         tagline: 'Local Zero-Knowledge Encrypted Vault',
         priceNote: 'Planned Pro License ($14.99 one-time) — FREE with 5 Founding Invites or Ko-fi Founding Pass',
         accentClass: 'text-purple-300 border-purple-400/35 bg-purple-500/15',
         highlights: [
-          'Locks sensitive documents, recovery keys, and private notes directly on your PC.',
+          'Locks sensitive documents, recovery keys, and private notes directly on your Windows PC or Android device.',
           'Zero-knowledge local encryption—no cloud account required.',
           'Fast drag-and-drop vault locking with clean Obsidian design.',
         ],
@@ -2433,7 +2621,7 @@
               class="tap-target btn-pure inline-flex items-center justify-center py-3 px-4 rounded-xl text-xs sm:text-sm font-extrabold text-[#050810]">
               💙 Send One-Time Tip →
             </a>
-            <a href="${SITE_CONFIG.KOFI_MEMBERSHIP_URL}" target="_blank" rel="noopener noreferrer"
+            <a href="${SITE_CONFIG.MEMBERSHIP_URL}" target="_blank" rel="noopener noreferrer"
               onclick="showToast('☕ Opening Ko-fi Founding Memberships!');"
               class="tap-target inline-flex items-center justify-center py-3 px-4 rounded-xl bg-sky-500/20 border border-sky-400/50 hover:border-[#2EE8D6] text-xs sm:text-sm font-bold text-sky-100 transition">
               ☕ Ko-fi Tiers ($3/$7/$12)
@@ -2444,7 +2632,33 @@
     }
 
     function openDownloadModal() {
+      revealDownloaderCodeInSetup();
       const amt = selectedPwywAmount;
+      const shaHtml = SITE_CONFIG.APK_SHA256
+        ? `<div class="mt-2 pt-2 border-t border-[#1D2D4A] text-[10.5px] font-mono text-slate-400 break-all">SHA-256: <span class="text-slate-200">${SITE_CONFIG.APK_SHA256}</span></div>`
+        : '';
+
+      const officialTrustBox = `
+        <div class="rounded-xl bg-[#070C18] border border-amber-400/35 p-3 text-[11.5px] text-slate-300 leading-relaxed">
+          <div class="font-bold text-amber-200 mb-0.5">🛡️ Official Source Verified • Zero Personal Info Required</div>
+          No email, signup, or personal data is collected. Only download PureStream from this official site, official GitHub Releases, or future official store listings.
+          ${shaHtml}
+        </div>
+      `;
+
+      const revealedCodeBox = `
+        <div class="rounded-xl bg-emerald-500/10 border border-emerald-400/45 p-3.5 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <div class="text-[10.5px] font-bold uppercase tracking-wider text-emerald-300">📺 7-Digit TV Downloader App Code (Unlocked)</div>
+            <div class="text-lg font-mono font-black text-white tracking-widest mt-0.5">${SITE_CONFIG.DOWNLOADER_CODE}</div>
+          </div>
+          <button onclick="copyDownloaderCode()"
+            class="px-4 py-2 rounded-xl bg-emerald-500/20 border border-emerald-400/55 hover:border-emerald-300 text-xs font-extrabold text-emerald-100 cursor-pointer transition">
+            📋 Copy Code
+          </button>
+        </div>
+      `;
+
       if (amt === 0) {
         openModal(
           `⬇️ PureStream ${SITE_CONFIG.APP_VERSION} for Android TV (Free)`,
@@ -2452,22 +2666,15 @@
             <div class="rounded-2xl bg-[#070C18] border border-emerald-400/35 p-4 flex items-center gap-3.5">
               <img src="${PURESTREAM_LOGO_DATA_URI}" alt="PureStream" class="ps-logo-img w-12 h-12 shrink-0" />
               <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                Your free, 100% unlocked copy of <strong>PureStream ${SITE_CONFIG.APP_VERSION}</strong> is ready. Download the APK directly below or enter Downloader code <span class="font-mono font-bold text-[#2EE8D6]">${SITE_CONFIG.DOWNLOADER_CODE}</span> on your TV.
+                Your free, 100% unlocked copy of <strong>PureStream ${SITE_CONFIG.APP_VERSION}</strong> is ready. Download the APK directly below or enter the unlocked 7-digit Downloader code on your TV or Firestick.
               </p>
             </div>
-            <div class="flex flex-col sm:flex-row gap-2.5">
-              <button onclick="triggerApkDownload(); closeModal();"
-                class="btn-pure flex-1 py-3 px-4 rounded-xl text-sm font-extrabold text-[#050810] cursor-pointer">
-                ⬇️ Download APK (${SITE_CONFIG.APP_VERSION})
-              </button>
-              <button onclick="copyDownloaderCode()"
-                class="py-3 px-4 rounded-xl bg-slate-800 border border-[#1D2D4A] hover:border-[#2EE8D6] text-xs font-bold text-slate-200 cursor-pointer">
-                📋 Copy TV Code: ${SITE_CONFIG.DOWNLOADER_CODE}
-              </button>
-            </div>
-            <p class="text-xs text-[#94A3B8] leading-relaxed">
-              💙 Love PureStream after movie night? You can support the developer anytime right inside the TV app's System tab.
-            </p>
+            ${revealedCodeBox}
+            <button onclick="triggerApkDownload();"
+              class="btn-pure w-full py-3 px-4 rounded-xl text-sm font-extrabold text-[#050810] cursor-pointer">
+              ⬇️ Download Direct APK (${SITE_CONFIG.APP_VERSION})
+            </button>
+            ${officialTrustBox}
           `
         );
       } else {
@@ -2477,30 +2684,24 @@
             <div class="rounded-2xl bg-[#070C18] border border-teal-400/35 p-4 flex items-center gap-3.5">
               <img src="${PURESTREAM_LOGO_DATA_URI}" alt="PureStream" class="ps-logo-img w-12 h-12 shrink-0" />
               <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                Your <strong>$${amt}</strong> contribution directly supports independent solo development and keeps PureStream fast and ad-free. You can download your APK right away and open the tip link below!
+                Your <strong>$${amt}</strong> contribution directly supports independent solo development and keeps PureStream fast and ad-free. Your Direct APK and 7-digit TV Downloader code are unlocked below!
               </p>
             </div>
-            <div class="flex flex-col gap-2.5">
-              <a href="${SITE_CONFIG.TIP_URL}" target="_blank" rel="noopener noreferrer"
-                onclick="showToast('💙 Opening $${amt} supporter tip page — thank you!');"
-                class="tap-target btn-pure w-full inline-flex items-center justify-center py-3 px-4 rounded-xl text-sm font-extrabold text-[#050810]">
-                💙 Support Solo Dev &amp; Tip ($${amt}) →
-              </a>
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                <button onclick="triggerApkDownload();"
-                  class="py-3 px-4 rounded-xl bg-emerald-500/15 border border-emerald-400/45 hover:border-emerald-300 text-xs font-extrabold text-emerald-200 cursor-pointer">
-                  ⬇️ Immediate APK Download
-                </button>
-                <button onclick="copyDownloaderCode()"
-                  class="py-3 px-4 rounded-xl bg-slate-800 border border-[#1D2D4A] hover:border-[#2EE8D6] text-xs font-bold text-slate-200 cursor-pointer">
-                  📋 Copy Code: ${SITE_CONFIG.DOWNLOADER_CODE}
-                </button>
-              </div>
-              <button onclick="selectPwyw(0); openDownloadModal();"
-                class="text-xs font-semibold text-[#94A3B8] hover:text-white underline underline-offset-4 py-1 cursor-pointer">
-                Or switch to $0 Free Download
-              </button>
-            </div>
+            <a href="${SITE_CONFIG.TIP_URL}" target="_blank" rel="noopener noreferrer"
+              onclick="showToast('💙 Opening $${amt} supporter tip page — thank you!');"
+              class="tap-target btn-pure w-full inline-flex items-center justify-center py-3 px-4 rounded-xl text-sm font-extrabold text-[#050810]">
+              💙 Support Solo Dev &amp; Tip ($${amt}) →
+            </a>
+            ${revealedCodeBox}
+            <button onclick="triggerApkDownload();"
+              class="w-full py-3 px-4 rounded-xl bg-emerald-500/15 border border-emerald-400/45 hover:border-emerald-300 text-xs font-extrabold text-emerald-200 cursor-pointer">
+              ⬇️ Immediate Direct APK Download (${SITE_CONFIG.APP_VERSION})
+            </button>
+            ${officialTrustBox}
+            <button onclick="selectPwyw(0); openDownloadModal();"
+              class="w-full text-xs font-semibold text-[#94A3B8] hover:text-white underline underline-offset-4 py-1 cursor-pointer">
+              Or switch to $0 Free Download
+            </button>
           `
         );
       }
@@ -2550,24 +2751,20 @@
           </div>
           <div class="space-y-3 text-xs leading-relaxed">
             <div class="rounded-xl bg-[#070C18] border border-[#1D2D4A] p-3.5">
-              <div class="font-bold text-[#2EE8D6] mb-1">1. Zero-Selling &amp; Zero-Monetization Guarantee</div>
-              PureStream and its developer <strong>never sell, rent, trade, or monetize</strong> your personal information, viewing activity, or account data to any third party, advertiser, or data broker.
+              <div class="font-bold text-emerald-300 mb-1">1. Zero Data Selling &amp; Zero Ad Trackers</div>
+              PureStream is built by an independent solo developer. We <strong>never sell, rent, trade, or share</strong> your personal information, viewing habits, or device identifiers with advertisers or data brokers.
             </div>
             <div class="rounded-xl bg-[#070C18] border border-[#1D2D4A] p-3.5">
-              <div class="font-bold text-sky-300 mb-1">2. On-Device Real-Time Playback Control</div>
-              Your filter toggles, themes, and audio preferences stay locally on your home TV. PureStream operates in real time strictly to mute flagged language or skip unwanted scenes as you watch.
+              <div class="font-bold text-[#2EE8D6] mb-1">2. No Account or Personal Info Required to Download</div>
+              Downloading PureStream ($0+ Pay What You Want) requires zero email signup or account registration. Optional launch waitlist emails or Founding Invite codes are saved only when you explicitly choose to enter or share them.
             </div>
             <div class="rounded-xl bg-[#070C18] border border-[#1D2D4A] p-3.5">
-              <div class="font-bold text-emerald-300 mb-1">3. Ephemeral, Non-Persistent Account Handoffs</div>
-              When you use optional phone-assisted sign-in or linking features, credentials are handed off transiently so your TV can authenticate locally—they are never permanently stored in plain text, logged, or shared.
+              <div class="font-bold text-sky-300 mb-1">3. On-Device Playback Control &amp; Encrypted Optional Sync</div>
+              Your filter preferences stay on your TV. Any optional household sync tokens or session handoffs are protected with strong encryption and can be disconnected and wiped permanently inside the app at any time.
             </div>
             <div class="rounded-xl bg-[#070C18] border border-[#1D2D4A] p-3.5">
-              <div class="font-bold text-amber-300 mb-1">4. Instant Revocation &amp; Full User Control</div>
-              You can disconnect any optional linked account, clear saved preferences, or disable TV permissions at any time directly inside the PureStream app.
-            </div>
-            <div class="rounded-xl bg-[#070C18] border border-[#1D2D4A] p-3.5">
-              <div class="font-bold text-slate-200 mb-1">5. No Advertising Trackers or Data Brokers</div>
-              PureStream contains zero third-party ad SDKs and never shares personal viewing history with marketing networks or external analytics brokers.
+              <div class="font-bold text-amber-300 mb-1">4. Optional Payments via Ko-fi</div>
+              Voluntary tips and Ko-fi memberships are processed directly by Ko-fi and its payment partners (Stripe / PayPal). PureStream never sees or stores your credit card or banking details.
             </div>
           </div>
           <div class="flex flex-wrap items-center justify-between gap-2 pt-2">
@@ -2586,28 +2783,32 @@
       openModal(
         '⚖️ Terms of Use, Copyright & Legal Disclaimer',
         `
-          <div class="flex items-center gap-3 rounded-2xl bg-[#070C18] border border-blue-400/30 p-3.5">
+          <div class="flex items-center gap-3 rounded-2xl bg-[#070C18] border border-teal-400/30 p-3.5">
             <img src="${PURESTREAM_LOGO_DATA_URI}" alt="PureStream" class="ps-logo-img w-10 h-10 shrink-0" />
             <div class="text-xs text-slate-300 leading-relaxed">
-              <strong class="text-white">© 2026 PureStream. All rights reserved.</strong><br/>
-              All PureStream software, logos, brand assets, user interface designs, and website content are protected by copyright and intellectual property laws.
+              <strong class="text-white">© 2026 PureStream. All Rights Reserved.</strong><br/>
+              Independent household playback utility for private home viewing.
             </div>
           </div>
           <div class="space-y-3 text-xs leading-relaxed">
             <div class="rounded-xl bg-[#070C18] border border-[#1D2D4A] p-3.5">
-              <div class="font-bold text-emerald-300 mb-1">1. Family Movie Act of 2005 Compliance (17 U.S.C. § 110(11))</div>
-              PureStream operates strictly as a user-directed, real-time household playback controller for private home viewing. It temporarily mutes audio or skips selected playback segments during authorized viewing and <strong>never alters, decrypts, rips, downloads, or creates fixed copies</strong> of any copyrighted motion picture or show.
+              <div class="font-bold text-emerald-300 mb-1">1. Family Movie Act of 2005 (17 U.S.C. § 110(11))</div>
+              PureStream operates strictly as a user-directed, real-time household playback controller for authorized private home viewing. It does not decrypt, rip, alter, or create fixed copies of any copyrighted motion picture or audio stream.
+            </div>
+            <div class="rounded-xl bg-[#070C18] border border-amber-400/40 p-3.5">
+              <div class="font-bold text-amber-200 mb-1">2. Official Distribution &amp; Anti-Tampering Warning</div>
+              PureStream is officially distributed <strong>exclusively</strong> through this official website, official GitHub Releases, and future official Google Play / Apple App Store listings. Do <strong>not</strong> download or install PureStream from third-party APK mirror sites, chat attachments, or modified app stores. Unauthorized re-uploading, mirroring, repackaging, reverse-engineering, or reselling is strictly prohibited, and the developer disclaims all liability for any unofficial or tampered copies.
             </div>
             <div class="rounded-xl bg-[#070C18] border border-[#1D2D4A] p-3.5">
-              <div class="font-bold text-amber-300 mb-1">2. "AS-IS" Content Filtering Disclaimer</div>
+              <div class="font-bold text-amber-300 mb-1">3. "AS-IS" Content Filtering Disclaimer</div>
               Because streaming providers frequently vary in regional cuts, promotional intros, ad breaks, and playback timing, PureStream is provided strictly <strong>"AS IS" and "AS AVAILABLE"</strong> without warranties of any kind. PureStream does not guarantee 100% catch accuracy for every word or scene and is <strong>not a substitute for parental supervision</strong>.
             </div>
             <div class="rounded-xl bg-[#070C18] border border-[#1D2D4A] p-3.5">
-              <div class="font-bold text-rose-300 mb-1">3. Limitation of Liability &amp; Hold Harmless</div>
+              <div class="font-bold text-rose-300 mb-1">4. Limitation of Liability &amp; Hold Harmless</div>
               By downloading or using PureStream, you agree that the independent developer shall not be liable for any direct, indirect, incidental, or consequential damages—including unfiltered content, third-party streaming app updates or changes, or device compatibility issues—and you agree to hold the developer harmless from any claims arising from your use of the software.
             </div>
             <div class="rounded-xl bg-[#070C18] border border-[#1D2D4A] p-3.5">
-              <div class="font-bold text-sky-300 mb-1">4. Trademark Non-Affiliation Notice</div>
+              <div class="font-bold text-sky-300 mb-1">5. Trademark Non-Affiliation Notice</div>
               Netflix, Prime Video, Max, Disney+, Hulu, Apple TV+, Peacock, Paramount+, YouTube, Google Play, and Apple App Store are trademarks or registered trademarks of their respective owners. PureStream is an independent software project with <strong>no affiliation, sponsorship, or endorsement</strong> by any streaming service or hardware manufacturer.
             </div>
           </div>
@@ -2645,6 +2846,7 @@
     // Boot
     window.addEventListener('DOMContentLoaded', () => {
       hydrateConfigAndLogos();
+      selectPwyw(5);
       initSimWaveform();
       initInviteProgram();
       simState.lastFrameTs = performance.now();
