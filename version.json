@@ -1,0 +1,10 @@
+{
+  "schema": 2,
+  "updated_utc": "2026-12-08T23:10:21Z",
+  "version_code": 10,
+  "version_name": "v8.28",
+  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.28/PureStream.apk",
+  "sha256": "909af65f65d63ef9cbb161bcb13b07d6d7e603c462a5e55d145df2e2f07182f5",
+  "size_bytes": 25660367,
+  "release_notes": "Improved playback sync, stability fixes, and SHA-256 verified OTA updates."
+}
