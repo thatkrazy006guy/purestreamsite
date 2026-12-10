@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-10T16:42:28Z",
-  "version_code": 11,
-  "version_name": "v8.29",
-  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.29/PureStream.apk",
-  "sha256": "34a24fc17988f930af550fdbae0d429f39ac747fa321dd03a0fd43575e4a9cd8",
-  "size_bytes": 25614353,
+  "updated_utc": "2026-12-10T16:47:08Z",
+  "version_code": 12,
+  "version_name": "v8.30",
+  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.30/PureStream.apk",
+  "sha256": "4894024918c5b7790e564b4a5ac8623847496dd3b254ab0dc7caace95d33bfdb",
+  "size_bytes": 25614355,
   "release_notes": "Fixed PIN-locked Netflix profile timeouts, improved multi-profile baseline detection, and sped up Quick Lock fallback to 45s."
 }
