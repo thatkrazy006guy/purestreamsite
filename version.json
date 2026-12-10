@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-10T17:09:55Z",
-  "version_code": 13,
-  "version_name": "v8.31",
-  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.31/PureStream.apk",
-  "sha256": "cae3b73af46995786424fb28aaedf27a37a389220d49af75abfc89c005bd4925",
-  "size_bytes": 25614364,
-  "release_notes": "Fixed PIN-locked Netflix profile detection (resuming shows + all-profile viewing history), faster profile switching, and cleaned updater UI icons."
+  "updated_utc": "2026-12-10T20:19:37Z",
+  "version_code": 14,
+  "version_name": "v8.32",
+  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.32/PureStream.apk",
+  "sha256": "6059fc7570a39134180789a6269da852cb804b0386fe11d3fbac587e753a2018",
+  "size_bytes": 25614357,
+  "release_notes": "Added Accessibility OSD cross-matching for PIN-locked Netflix profiles so resumed shows lock automatically without Quick Lock."
 }
