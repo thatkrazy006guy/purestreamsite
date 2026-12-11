@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-10T20:19:37Z",
-  "version_code": 14,
-  "version_name": "v8.32",
-  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.32/PureStream.apk",
-  "sha256": "6059fc7570a39134180789a6269da852cb804b0386fe11d3fbac587e753a2018",
-  "size_bytes": 25614357,
-  "release_notes": "Added Accessibility OSD cross-matching for PIN-locked Netflix profiles so resumed shows lock automatically without Quick Lock."
+  "updated_utc": "2026-12-11T03:31:15Z",
+  "version_code": 15,
+  "version_name": "v8.33",
+  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.33/PureStream.apk",
+  "sha256": "92733978c9f714575fa940a0f73569dbaa5f237d2dbb9b88a9ec7a0a0a5d9b45",
+  "size_bytes": 25630748,
+  "release_notes": "Added Per-Profile PIN Unlock via Phone QR Code (with manual TV fallback), instant movie and TV episode resume matching, and cross-profile/same-profile clock-proximity protection."
 }
