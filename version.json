@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-11T03:31:15Z",
-  "version_code": 15,
-  "version_name": "v8.33",
-  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.33/PureStream.apk",
-  "sha256": "92733978c9f714575fa940a0f73569dbaa5f237d2dbb9b88a9ec7a0a0a5d9b45",
-  "size_bytes": 25630748,
-  "release_notes": "Added Per-Profile PIN Unlock via Phone QR Code (with manual TV fallback), instant movie and TV episode resume matching, and cross-profile/same-profile clock-proximity protection."
+  "updated_utc": "2026-12-12T05:58:31Z",
+  "version_code": 16,
+  "version_name": "v8.34",
+  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.34/PureStream.apk",
+  "sha256": "a93dacf65eb0e555518d4bf6263d2209417b3aaa4231c788dcaf282a48542d97",
+  "size_bytes": 25630739,
+  "release_notes": "Fixed Netflix 2-step React login during PIN-locked profile QR unlock."
 }
