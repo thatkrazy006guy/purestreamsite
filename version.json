@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-14T00:04:40Z",
-  "version_code": 18,
-  "version_name": "v8.36",
-  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.36/PureStream.apk",
-  "sha256": "b937d320b405fe597dc26d40e25c6da5507ff54b5b74be93ebce9eb709fee0db",
-  "size_bytes": 25647124,
-  "release_notes": "Added a dedicated Pro & Sync left-rail tab for Pro Key, Family Presets, Multi-TV Sync, Movie Checker & Custom Words, decluttered System, and added an Area-by-Area Setup Guide."
+  "updated_utc": "2026-12-14T18:01:53Z",
+  "version_code": 19,
+  "version_name": "v8.37",
+  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.37/PureStream.apk",
+  "sha256": "4c809c60f841534f1f1d3267d632d01c93851438cca10585a1f0f839ef4a71f7",
+  "size_bytes": 25647121,
+  "release_notes": "PureStream v8.37 OTA release."
 }
