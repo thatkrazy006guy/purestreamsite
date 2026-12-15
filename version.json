@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-15T18:30:21Z",
-  "version_code": 22,
-  "version_name": "v8.40",
-  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.40/PureStream.apk",
-  "sha256": "431e1fa41376bcc37de564fc0730b4e266bae08023c1b97bc7bdb5051f9da725",
-  "size_bytes": 25663514,
-  "release_notes": "Universal Phone, Tablet & Android TV experience: auto-selects Direct Mobile/Bluetooth audio on phones & tablets, hides TV/soundbar-only tools on mobile, adds in-app Android 13-16 Restricted Settings & Samsung unlock flow, and updates mobile setup guidance."
+  "updated_utc": "2026-12-15T21:28:04Z",
+  "version_code": 23,
+  "version_name": "v8.41",
+  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.41/PureStream.apk",
+  "sha256": "2f0a8fe57f9ef9b0703b3eaf8874109593bae8c7d03a270f9de3550a70e32e12",
+  "size_bytes": 25663507,
+  "release_notes": "Fix Netflix autoplay +1 episode double-advance bug so back-to-back episodes lock onto the exact active episode with full runtime and movie ID, preserving all subtitle mute and skip zones."
 }
