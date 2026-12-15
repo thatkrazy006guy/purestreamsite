@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-15T03:45:41Z",
-  "version_code": 20,
-  "version_name": "v8.38",
-  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.38/PureStream.apk",
-  "sha256": "605c50ad725d940b16d9c1cb777efc5af439f8986a49d97e3307e21ea2a946c2",
-  "size_bytes": 25663510,
-  "release_notes": "Universal Pre-Roll and Ad auto-measurement, keyless OpenSubtitles v3 retail tracks, 2.5s splash Tier-1 sync, and Smart Auto-Snap."
+  "updated_utc": "2026-12-15T17:08:24Z",
+  "version_code": 21,
+  "version_name": "v8.39",
+  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.39/PureStream.apk",
+  "sha256": "6b856457214e36ee271fd6180289fbcab9af1a54fad1ea627c765c9e1116f487",
+  "size_bytes": 25663513,
+  "release_notes": "Adaptive Android portrait phone layout with bottom nav and system-bar insets, universal Pre-Roll and Ad auto-measurement, keyless OpenSubtitles v3 retail tracks, 2.5s splash Tier-1 sync, and Smart Auto-Snap."
 }
