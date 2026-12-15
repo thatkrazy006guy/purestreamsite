@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-15T17:08:24Z",
-  "version_code": 21,
-  "version_name": "v8.39",
-  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.39/PureStream.apk",
-  "sha256": "6b856457214e36ee271fd6180289fbcab9af1a54fad1ea627c765c9e1116f487",
-  "size_bytes": 25663513,
-  "release_notes": "Adaptive Android portrait phone layout with bottom nav and system-bar insets, universal Pre-Roll and Ad auto-measurement, keyless OpenSubtitles v3 retail tracks, 2.5s splash Tier-1 sync, and Smart Auto-Snap."
+  "updated_utc": "2026-12-15T18:30:21Z",
+  "version_code": 22,
+  "version_name": "v8.40",
+  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.40/PureStream.apk",
+  "sha256": "431e1fa41376bcc37de564fc0730b4e266bae08023c1b97bc7bdb5051f9da725",
+  "size_bytes": 25663514,
+  "release_notes": "Universal Phone, Tablet & Android TV experience: auto-selects Direct Mobile/Bluetooth audio on phones & tablets, hides TV/soundbar-only tools on mobile, adds in-app Android 13-16 Restricted Settings & Samsung unlock flow, and updates mobile setup guidance."
 }
