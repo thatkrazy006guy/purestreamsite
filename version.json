@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-15T21:33:09Z",
-  "version_code": 24,
-  "version_name": "v8.42",
-  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.42/PureStream.apk",
-  "sha256": "1a3874ab08c88c0ad80744d8ff607f7706c30662808479b9940aa5cab57c4106",
-  "size_bytes": 25663506,
-  "release_notes": "Hotfix: eliminate Android TV startup StackOverflowError in audioOutputTagline while keeping universal mobile/tablet audio defaults, Android 13-16 Restricted Settings helper, and the Netflix autoplay episode fix."
+  "updated_utc": "2026-12-17T19:30:17Z",
+  "version_code": 25,
+  "version_name": "v8.43",
+  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.43/PureStream.apk",
+  "sha256": "b852d5133be8e5a37abf2fee22fa78c77d702405be9f6d9e02d57df791d291aa",
+  "size_bytes": 25663502,
+  "release_notes": "Enforce strict supported video streaming app allowlist on Android mobile & TV so music apps (Suno, Spotify, YouTube Music) and foreground UI/AI apps (Gemini, system overlays) never trigger subtitle scans."
 }
