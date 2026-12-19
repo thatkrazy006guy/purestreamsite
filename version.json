@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-17T19:30:17Z",
-  "version_code": 25,
-  "version_name": "v8.43",
-  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.43/PureStream.apk",
-  "sha256": "b852d5133be8e5a37abf2fee22fa78c77d702405be9f6d9e02d57df791d291aa",
-  "size_bytes": 25663502,
-  "release_notes": "Enforce strict supported video streaming app allowlist on Android mobile & TV so music apps (Suno, Spotify, YouTube Music) and foreground UI/AI apps (Gemini, system overlays) never trigger subtitle scans."
+  "updated_utc": "2026-12-19T18:17:11Z",
+  "version_code": 26,
+  "version_name": "v8.44",
+  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.44/PureStream.apk",
+  "sha256": "5d1efb6db1e3f3c2484f537c2c8a2be78a2c6e92bf7d66a41c8954697937ffe4",
+  "size_bytes": 25679884,
+  "release_notes": "Adaptive Quick Start platform picker (hides unused Netflix/Prime sync & adds guided Netflix PIN/Profile step), optional on-device Prime Video Watch History sync, 1-click Resume/Next Quick-Lock, and 55s Render stall fix."
 }
