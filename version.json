@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-19T18:17:11Z",
-  "version_code": 26,
-  "version_name": "v8.44",
-  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.44/PureStream.apk",
-  "sha256": "5d1efb6db1e3f3c2484f537c2c8a2be78a2c6e92bf7d66a41c8954697937ffe4",
-  "size_bytes": 25679884,
-  "release_notes": "Adaptive Quick Start platform picker (hides unused Netflix/Prime sync & adds guided Netflix PIN/Profile step), optional on-device Prime Video Watch History sync, 1-click Resume/Next Quick-Lock, and 55s Render stall fix."
+  "updated_utc": "2026-12-19T18:34:10Z",
+  "version_code": 27,
+  "version_name": "v8.45",
+  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.45/PureStream.apk",
+  "sha256": "111c281cf9cd63cd7a233b363fd5cfd6749affd43d0ac9e49709b50368d07106",
+  "size_bytes": 25679898,
+  "release_notes": "Add Prime Video Phone QR Code sync on TV, native keyboard & fixed WebView keyboard sign-in for phones/tablets, automatic Amazon 2FA/OTP prompt reveal, and stricter Prime session verification."
 }
