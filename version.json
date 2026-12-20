@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-19T18:34:10Z",
-  "version_code": 27,
-  "version_name": "v8.45",
-  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.45/PureStream.apk",
-  "sha256": "111c281cf9cd63cd7a233b363fd5cfd6749affd43d0ac9e49709b50368d07106",
-  "size_bytes": 25679898,
-  "release_notes": "Add Prime Video Phone QR Code sync on TV, native keyboard & fixed WebView keyboard sign-in for phones/tablets, automatic Amazon 2FA/OTP prompt reveal, and stricter Prime session verification."
+  "updated_utc": "2026-12-20T23:30:02Z",
+  "version_code": 28,
+  "version_name": "v8.46",
+  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.46/PureStream.apk",
+  "sha256": "f84e0bc10e82f8036a33eed5f8d6a91dc9b663db5d8c806e51675ca5f94bc4f8",
+  "size_bytes": 25696288,
+  "release_notes": "Fix stacked -1.1s early profanity mute lead (re-tuned to crisp -670ms lead / +550ms tail), spread 400 dialogue sync anchors across 100% of movies, prefer clean retail subtitles over fan resyncs, and add 30s PureStreamSync drift telemetry."
 }
