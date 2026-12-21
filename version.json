@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-21T20:34:20Z",
-  "version_code": 30,
-  "version_name": "v8.48",
-  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.48/PureStream.apk",
-  "sha256": "70578813ff03d0d86777b0619b5ca95c998695623317abd7d688d089cd872520",
-  "size_bytes": 25696274,
+  "updated_utc": "2026-12-21T21:52:50Z",
+  "version_code": 31,
+  "version_name": "v8.49",
+  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.49/PureStream.apk",
+  "sha256": "062bc6bb547543950f95282e279ba62aa7c46a06850f785b978586899da446a9",
+  "size_bytes": 25925640,
   "release_notes": "Align Quick Start onboarding for Prime Video and Netflix (both Recommended and Skippable via QR), add multi-profile Amazon Prime Video discovery and TV profile pinning, update Dashboard status badges to show Netflix and Prime Video dynamically, move Manual Quick-Lock strictly to Streaming settings and unmatched fallback, and re-tune profanity mute lead/tail timing with 30s PureStreamSync drift telemetry."
 }
