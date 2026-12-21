@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-20T23:30:02Z",
-  "version_code": 28,
-  "version_name": "v8.46",
-  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.46/PureStream.apk",
-  "sha256": "f84e0bc10e82f8036a33eed5f8d6a91dc9b663db5d8c806e51675ca5f94bc4f8",
-  "size_bytes": 25696288,
-  "release_notes": "Fix stacked -1.1s early profanity mute lead (re-tuned to crisp -670ms lead / +550ms tail), spread 400 dialogue sync anchors across 100% of movies, prefer clean retail subtitles over fan resyncs, and add 30s PureStreamSync drift telemetry."
+  "updated_utc": "2026-12-21T19:57:53Z",
+  "version_code": 29,
+  "version_name": "v8.47",
+  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.47/PureStream.apk",
+  "sha256": "b35664ea0a6cf9f3f676648959dd13b970ad87ea92c03f9dd2f8491be6d844cc",
+  "size_bytes": 25696279,
+  "release_notes": "Align Quick Start onboarding for Prime Video and Netflix (both Recommended and Skippable via QR), add multi-profile Amazon Prime Video discovery and TV profile pinning, update Dashboard status badges to show Netflix and Prime Video dynamically, move Manual Quick-Lock strictly to Streaming settings and unmatched fallback, and re-tune profanity mute lead/tail timing with 30s PureStreamSync drift telemetry."
 }
