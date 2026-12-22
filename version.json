@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-22T05:05:25Z",
-  "version_code": 33,
-  "version_name": "v8.51",
-  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.51/PureStream.apk",
-  "sha256": "e4c025584bd7c8091c1047ccf57bd3952c4f65777ab38ac7244d197ca52976aa",
-  "size_bytes": 25925942,
-  "release_notes": "Switch every QR screen to 100% offline local ZXing generation with 3-attempt cloud retries, promote MediaListenerService to an LMK-shielded Foreground Service with a live Keep Alive (Energy Opt.) tile, add 2x Render cold-start subtitle scrape retries, fix multi-profile Netflix scoring (Profile 3+) and stale cross-profile Quick-Lock pre-fills, and add multi-PIN Netflix unlock looping plus Amazon Prime Video multi-profile pinning."
+  "updated_utc": "2026-12-22T17:55:56Z",
+  "version_code": 34,
+  "version_name": "v8.52",
+  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.52/PureStream.apk",
+  "sha256": "dbed5bb8dfb6246bf87e4a136eed6a11c3ee44cc5d9590a389a6310c4be9a070",
+  "size_bytes": 25925926,
+  "release_notes": "Convert all QR screens to 100% offline local ZXing generation, promote MediaListenerService to an LMK-shielded Foreground Service with a live Keep Alive (Energy Opt.) tile, add 2x Render cold-start subtitle scrape retries, and fix Netflix multi-profile scoring (Profile 3+) plus stale cross-profile Quick-Lock pre-fills."
 }
