@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-22T17:55:56Z",
-  "version_code": 34,
-  "version_name": "v8.52",
-  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.52/PureStream.apk",
-  "sha256": "dbed5bb8dfb6246bf87e4a136eed6a11c3ee44cc5d9590a389a6310c4be9a070",
-  "size_bytes": 25925926,
+  "updated_utc": "2026-12-22T18:14:53Z",
+  "version_code": 35,
+  "version_name": "v8.53",
+  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.53/PureStream.apk",
+  "sha256": "11147d208cc2afbb3391da4c08a315c83040b374d0f6eaaa45587b042ccae96e",
+  "size_bytes": 25925922,
   "release_notes": "Convert all QR screens to 100% offline local ZXing generation, promote MediaListenerService to an LMK-shielded Foreground Service with a live Keep Alive (Energy Opt.) tile, add 2x Render cold-start subtitle scrape retries, and fix Netflix multi-profile scoring (Profile 3+) plus stale cross-profile Quick-Lock pre-fills."
 }
