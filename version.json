@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-22T03:06:49Z",
-  "version_code": 32,
-  "version_name": "v8.50",
-  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.50/PureStream.apk",
-  "sha256": "12bf47cdb52d1c3dd5f171c29894031d0f3fcdd9d8436cde601f5fb1b85b444a",
-  "size_bytes": 25925937,
-  "release_notes": "Align Quick Start onboarding for Prime Video and Netflix (both Recommended and Skippable via QR), add multi-profile Amazon Prime Video discovery and TV profile pinning, update Dashboard status badges to show Netflix and Prime Video dynamically, move Manual Quick-Lock strictly to Streaming settings and unmatched fallback, and re-tune profanity mute lead/tail timing with 30s PureStreamSync drift telemetry."
+  "updated_utc": "2026-12-22T05:05:25Z",
+  "version_code": 33,
+  "version_name": "v8.51",
+  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.51/PureStream.apk",
+  "sha256": "e4c025584bd7c8091c1047ccf57bd3952c4f65777ab38ac7244d197ca52976aa",
+  "size_bytes": 25925942,
+  "release_notes": "Switch every QR screen to 100% offline local ZXing generation with 3-attempt cloud retries, promote MediaListenerService to an LMK-shielded Foreground Service with a live Keep Alive (Energy Opt.) tile, add 2x Render cold-start subtitle scrape retries, fix multi-profile Netflix scoring (Profile 3+) and stale cross-profile Quick-Lock pre-fills, and add multi-PIN Netflix unlock looping plus Amazon Prime Video multi-profile pinning."
 }
