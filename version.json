@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-22T18:14:53Z",
-  "version_code": 35,
-  "version_name": "v8.53",
-  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.53/PureStream.apk",
-  "sha256": "11147d208cc2afbb3391da4c08a315c83040b374d0f6eaaa45587b042ccae96e",
-  "size_bytes": 25925922,
-  "release_notes": "Convert all QR screens to 100% offline local ZXing generation, promote MediaListenerService to an LMK-shielded Foreground Service with a live Keep Alive (Energy Opt.) tile, add 2x Render cold-start subtitle scrape retries, and fix Netflix multi-profile scoring (Profile 3+) plus stale cross-profile Quick-Lock pre-fills."
+  "updated_utc": "2026-12-26T06:57:55Z",
+  "version_code": 36,
+  "version_name": "v8.54",
+  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.54/PureStream.apk",
+  "sha256": "7b33208824e8c33e472e6a3f2284d3a933cd767654808d42a546a555ef37bddc",
+  "size_bytes": 25925923,
+  "release_notes": "Kodi Support updates"
 }
