@@ -1,10 +1,10 @@
 {
   "schema": 2,
-  "updated_utc": "2026-12-29T22:35:36Z",
-  "version_code": 39,
-  "version_name": "v8.57",
-  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.57/PureStream.apk",
-  "sha256": "c2e33eafcebe3689ca806c06ae2aa5f30e99862ee2f45908b819a27295648ed1",
-  "size_bytes": 25925921,
-  "release_notes": "Added automatic Kodi JSON-RPC TV show/season/episode detection (Player.GetItem + GetInfoLabels) so Kodi TV shows match cleanly even when Android MediaSession omits the series name; throttled Kodi local clock polling to 3s for lower overhead."
+  "updated_utc": "2027-01-02T03:20:04Z",
+  "version_code": 40,
+  "version_name": "v8.58",
+  "apk_url": "https://github.com/thatkrazy006guy/purestream-releases/releases/download/v8.58/PureStream.apk",
+  "sha256": "855c0376ebabb1b13bc32cb21763f20429b5b85881f4679761c9f8107dd7550a",
+  "size_bytes": 25925917,
+  "release_notes": "- Fixed Kodi repeat-skip loop (25s per-zone cooldown, keyframe landing buffer, and seek clock sync)\n- Added D-pad Quick Help button with per-tab guides and cleaner everyday navigation labels\n- Cloudflare Edge zero-storage phone QR pairing and Prime Video WebView login zoom fixes"
 }
